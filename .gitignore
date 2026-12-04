@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+weights/
+*.safetensors
+*.pth
+*.pt
+data/raw_div2k/
+data/raw_df8k_masks/
+data/prepared/
+data/*.zip
+results/visuals/
+.DS_Store

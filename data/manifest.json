@@ -1,0 +1,2323 @@
+{
+  "source_dataset": "DIV2K_valid_HR",
+  "df8k_masks_used": true,
+  "resolutions": [
+    512,
+    1024,
+    2048
+  ],
+  "regimes": [
+    "freeform",
+    "thin_sparse"
+  ],
+  "splits": {
+    "dev": [
+      {
+        "id": "dev_000",
+        "source": "0801.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_000.png",
+            "image_sha256": "1f633c2d483f8b3d0e6a1c7ea9270d20cfd36dbf788815ea739917c4a2bee722",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_000.png",
+            "freeform_sha256": "0f0bd3913be8fc932cd372ba3a663f6fcda537d57ac0cdc53867edaac681925f",
+            "freeform_cov": 0.0562,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_000.png",
+            "thin_sparse_sha256": "cf3dd6dc66fa56ae7ada57a909314cca7b3860b14614008d336728af2989982e",
+            "thin_sparse_cov": 0.0254
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_000.png",
+            "image_sha256": "e70372bb912cfede32026ee87298695cb47c5d701f2710076d541b561d702c3a",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_000.png",
+            "freeform_sha256": "5218330d3d5899d4ce1f4d42abc52635b9d982b70330dc7ad9619dc88f1d1392",
+            "freeform_cov": 0.0561,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_000.png",
+            "thin_sparse_sha256": "5b840bb0c2fbdda33d6edfb859f533d6e752d88e8fec06711255076502bb559f",
+            "thin_sparse_cov": 0.0231
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_000.png",
+            "image_sha256": "2e9e6c8533755f659515348bc911098c32150169f2da39cead502b215c0fa818",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_000.png",
+            "freeform_sha256": "ef0c31aac360340d99bd506a9245d503be3c16a9140cfb727d0ebed57f358d9f",
+            "freeform_cov": 0.0562,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_000.png",
+            "thin_sparse_sha256": "75923bd655f4e7c767b625b9d433ba12146fa8a08b13185d6a3f02d9cd191d36",
+            "thin_sparse_cov": 0.0255
+          }
+        }
+      },
+      {
+        "id": "dev_001",
+        "source": "0802.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_001.png",
+            "image_sha256": "b1055be6d1fdb9c5918e406ffc3314bb8b7d6463e8d881dc9c9f80806555054d",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_001.png",
+            "freeform_sha256": "02a9e784ec240edf5f9eaf6f340fdd799e44c2ecc1786095e78a327ea6039f08",
+            "freeform_cov": 0.0793,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_001.png",
+            "thin_sparse_sha256": "f93852be73f2f1b2fca5756dc87eb9172fa04212b9a517d9bc37aee5be3c291b",
+            "thin_sparse_cov": 0.0131
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_001.png",
+            "image_sha256": "452657ebe7f53f0b4f4ccad26656af9abe0ccbf5e713a173f3085cbe93e120cb",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_001.png",
+            "freeform_sha256": "fc4577254682111d4138beb19ae8352efcce4c213d327cb7b4bf575efda1e830",
+            "freeform_cov": 0.0795,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_001.png",
+            "thin_sparse_sha256": "9b066c7ba4e581fdc91f94dbbf701596d12005d062e94289a10aa4d17b670973",
+            "thin_sparse_cov": 0.0282
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_001.png",
+            "image_sha256": "8d89e21adeac4715778ae06d12003bca922b162d421e1f759b134b4de7a7b9e1",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_001.png",
+            "freeform_sha256": "c8bc610bf40c0c4c2b881b5220790846ef68c55723e6204896a9c5bf47e6a5e9",
+            "freeform_cov": 0.0796,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_001.png",
+            "thin_sparse_sha256": "c7c5e5515147289b0e6fee6bb2aff400f1b0035d70d2d96a89894bc54357759e",
+            "thin_sparse_cov": 0.0346
+          }
+        }
+      },
+      {
+        "id": "dev_002",
+        "source": "0803.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_002.png",
+            "image_sha256": "ea9c23d2ae2276a9421d2ee74f3da6779696ae3b5ff7e94e2d5676449cbd8e9f",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_002.png",
+            "freeform_sha256": "3db64cab8e136def25e2cb0f98f1fe5806f0aef1d53780bb229a46dba4f0f448",
+            "freeform_cov": 0.1485,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_002.png",
+            "thin_sparse_sha256": "1a09f4227ee9a7631b5855cecfc54ee91817ad8d451afbec3b709bdbd7c028d5",
+            "thin_sparse_cov": 0.0347
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_002.png",
+            "image_sha256": "319fd169bd68fe1a38ccc0f82a99ec09fdf5cad4268d6f42f378b7ed25a57070",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_002.png",
+            "freeform_sha256": "5dec6ffa4ac6ab085f64c3561b811dc44ddbecc854f25b80831e475ee6c46b4b",
+            "freeform_cov": 0.1485,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_002.png",
+            "thin_sparse_sha256": "416880aa92ddf6e874bdd59baca678a0ce6eeefaca8ee3aaaeb2608ae92a0ea9",
+            "thin_sparse_cov": 0.0328
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_002.png",
+            "image_sha256": "e090e268316899bba85d6b13acd933c5044bfc3612a41f79349d091b168ec3f6",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_002.png",
+            "freeform_sha256": "b381b57713f761b114e02c04e691c322b0d2e67143b82b99f844dfaec62b9132",
+            "freeform_cov": 0.1485,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_002.png",
+            "thin_sparse_sha256": "8d42b7bc24a18efcdd79eb2b17635eb4f09d023bbdfbe717f530a3bef1b1ab12",
+            "thin_sparse_cov": 0.0169
+          }
+        }
+      },
+      {
+        "id": "dev_003",
+        "source": "0804.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_003.png",
+            "image_sha256": "c5245378bbbe7c83ff1aa8b7d7d5ededdce4374bf81d1f3012d8eae597db264a",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_003.png",
+            "freeform_sha256": "5fe6f261f3bb098272fce8c8ad2e0e86d01f8859bef7b8d34ad4445ded82a48c",
+            "freeform_cov": 0.0958,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_003.png",
+            "thin_sparse_sha256": "4d84ebb7b7d63e3c292f9e507f676beb94bc9ad60b06d64a6fe05a00954d2cd7",
+            "thin_sparse_cov": 0.0354
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_003.png",
+            "image_sha256": "71f0fed93581a76e16a98070a31fac9644baf4e5829ceedef6dc61ba7aa50beb",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_003.png",
+            "freeform_sha256": "58c819353fb729f688ba572c458b5997a94e8f4d7a18c322430c89bc47020d4d",
+            "freeform_cov": 0.096,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_003.png",
+            "thin_sparse_sha256": "ba9fadac33c9ab17ead36e9e1c6ca247d4a2d28f44c4046f952388e2ac1c383a",
+            "thin_sparse_cov": 0.0348
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_003.png",
+            "image_sha256": "f6deb7915cd1113bf9523d76b4846c8bc2e15cd48d7f68b176634b6b667d1f82",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_003.png",
+            "freeform_sha256": "741b178e93ef92008077a1880e8a9ea15ad14b2455b0498c6c5a619a0f7b7962",
+            "freeform_cov": 0.096,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_003.png",
+            "thin_sparse_sha256": "6b3ba7f74a72f2c65a62e6df47694e6d1f13cd2bb60b45aeb4c2ca55b21150f0",
+            "thin_sparse_cov": 0.0231
+          }
+        }
+      },
+      {
+        "id": "dev_004",
+        "source": "0805.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_004.png",
+            "image_sha256": "d2af14f37e91c8309b3df0bb091861ae0453e207fd47ef63db7b5e499dc54cb2",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_004.png",
+            "freeform_sha256": "69ad90f05891ea4ceca993f98ec4ae6f899cf523441479e8dcaf6b8dd9903db1",
+            "freeform_cov": 0.0846,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_004.png",
+            "thin_sparse_sha256": "b3a78cbce036acc3d9a41f36127aa85376a728fd2bbeb07283acdec7851bbc78",
+            "thin_sparse_cov": 0.0257
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_004.png",
+            "image_sha256": "25467c8bb875d9dac293dcfbc6f96c702a7cfa47b7bdf60ca59f9a6e1d67ec4c",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_004.png",
+            "freeform_sha256": "9c1dd202381cd755e8782fa0809ca00c6855e207ce3d52ec3d6a4707fce98637",
+            "freeform_cov": 0.0844,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_004.png",
+            "thin_sparse_sha256": "a5800229a598c4402206499815998e5f317475ffa03994248572c4b458b4d699",
+            "thin_sparse_cov": 0.0281
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_004.png",
+            "image_sha256": "21c870e740c7a28dd1778e13cce8c180000842c60517efba903c0452b7560564",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_004.png",
+            "freeform_sha256": "2c8982e1090e7f2c3751e6df2da70f3694439cce40e2621acb126bf537db6518",
+            "freeform_cov": 0.0844,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_004.png",
+            "thin_sparse_sha256": "8581fba13dabb9675cdebc7886c8940d83702b5698f079b2fe6b4a3de829c812",
+            "thin_sparse_cov": 0.0254
+          }
+        }
+      },
+      {
+        "id": "dev_005",
+        "source": "0806.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_005.png",
+            "image_sha256": "7a9892d3ff33dd793f6fb0b95368a67ed0f6ce3f74bddcec0b0640bf85c86af8",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_005.png",
+            "freeform_sha256": "eaf764436d0d637e9b4394bfbf604175dc15501d3b6b0487188629ce0fdcf6b5",
+            "freeform_cov": 0.0576,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_005.png",
+            "thin_sparse_sha256": "b43fb35882a47dbf0d08417e01da8f40a645f48b916943569dc088b687b3c646",
+            "thin_sparse_cov": 0.0321
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_005.png",
+            "image_sha256": "838336e1cdd2508c8ec012501ca96ebc48167c51dabd37081d319f7eb62b5472",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_005.png",
+            "freeform_sha256": "a5b2213d114a6166b0d6e599307e71e7b86598dcef876a24d9d1617e0962383c",
+            "freeform_cov": 0.0575,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_005.png",
+            "thin_sparse_sha256": "62081e3d2e870de5ab37c66be921b91719d6426d894d8395e8f7e776b0548a3b",
+            "thin_sparse_cov": 0.0324
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_005.png",
+            "image_sha256": "0a69c30d536440cb340199c2895ea54a80b195ce993e4c3d4ba277bcf96a44b2",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_005.png",
+            "freeform_sha256": "cf91a91520b1be88dc71cc8b86ed97c956acbf805316dac472031568c9692828",
+            "freeform_cov": 0.0576,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_005.png",
+            "thin_sparse_sha256": "1c61c80dc65b0aa6e7a29ae3458d1649cecb13753078ee6d9adf9bdee973abee",
+            "thin_sparse_cov": 0.0294
+          }
+        }
+      },
+      {
+        "id": "dev_006",
+        "source": "0807.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_006.png",
+            "image_sha256": "660116c2476b7d9fb8c2de1990f64bc6f44da77933cccdec846af60e438439fe",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_006.png",
+            "freeform_sha256": "f2104de90bf6a023bad91d671f51db18e31104fc26ad90a7ab0fbe80474fae57",
+            "freeform_cov": 0.1618,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_006.png",
+            "thin_sparse_sha256": "90a851159200feb2b7886ec4669b3a0545046519f55dd4bee4f55bbaf4bfb727",
+            "thin_sparse_cov": 0.0315
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_006.png",
+            "image_sha256": "0e6cf5fac658d51f4c22f7f60fa2ca891a4259c143a2853cba375123c2a22810",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_006.png",
+            "freeform_sha256": "9a2176812f51a6848198cd2e5cd159bdace2e96d350e1d441617c5e6ab495caa",
+            "freeform_cov": 0.1618,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_006.png",
+            "thin_sparse_sha256": "43e4ecf28cf16e1b1794d381cc7fb08e83630d7ffcf7e8c97229a88753d757ac",
+            "thin_sparse_cov": 0.016
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_006.png",
+            "image_sha256": "394816bcfbc0f0f58693d53311635e062c9b22d401d9ddcf582b2b711d667c94",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_006.png",
+            "freeform_sha256": "52618d61fa35d3442b163ac1d23139bcaf3edf140ea53058cc29c9c9b5f14251",
+            "freeform_cov": 0.1618,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_006.png",
+            "thin_sparse_sha256": "34f3b32041741f25eab9627d0b9926bd68999bae32e04b823d054deb6c356853",
+            "thin_sparse_cov": 0.0309
+          }
+        }
+      },
+      {
+        "id": "dev_007",
+        "source": "0808.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_007.png",
+            "image_sha256": "e4d74ecc5631646290e130b41b9e2a6dde75ca0050c49dbf6a1fe2fcf95ffbca",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_007.png",
+            "freeform_sha256": "32bf3cc3e485bf08f510dcab6c70539fc9fbfe9713320a7d465f40ccb7a25e3e",
+            "freeform_cov": 0.1026,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_007.png",
+            "thin_sparse_sha256": "7915f7497e680b22507d9e740aee62d369a3c8b3da4ea33918a9890aae1b296d",
+            "thin_sparse_cov": 0.0377
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_007.png",
+            "image_sha256": "d64069dca49f1e318fd7d3cb7f3d18b327e8b65a51e1c128339c72f983ded8c3",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_007.png",
+            "freeform_sha256": "39da9c1fb4faec43f8f0b85fb8b8c0044fe5382e15e5e9d96f9fda1f842f0add",
+            "freeform_cov": 0.1026,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_007.png",
+            "thin_sparse_sha256": "aa9c2f0c71f1c1471a93575ff04ae7ea5bb42dd45652b11a4b5994c1061b9af5",
+            "thin_sparse_cov": 0.0167
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_007.png",
+            "image_sha256": "5c632f7b3294fde96f618c39f597ce81e15509ce4c56c5c03928ca4e740a1f4c",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_007.png",
+            "freeform_sha256": "ec267e2a12a9ac64c2027bdf482318b0e519fc3a76c0c48dbe705293360b3642",
+            "freeform_cov": 0.1026,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_007.png",
+            "thin_sparse_sha256": "fae2a093b19931f5a12947b50b62e66a7b73ce2c5a3b83c63bdcae8a65e2f456",
+            "thin_sparse_cov": 0.0265
+          }
+        }
+      },
+      {
+        "id": "dev_008",
+        "source": "0809.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_008.png",
+            "image_sha256": "b703a3f0d305d0da39f4fcd0876f4ae6bfa73203f05f23ae797ed56fcb000820",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_008.png",
+            "freeform_sha256": "1e342e31c6c900b153cfeb53f5ac2924de135f01b7da86366289e823d156fdd6",
+            "freeform_cov": 0.0384,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_008.png",
+            "thin_sparse_sha256": "40c5805efd2a40b7be5b97b07cc5df1456444609e6070b56c04a3a319d5caa1d",
+            "thin_sparse_cov": 0.0156
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_008.png",
+            "image_sha256": "e96af8be97a0e552b0bbc52129d7fdd76b1cae425c439e3bdeb0e5b6769307cd",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_008.png",
+            "freeform_sha256": "bcbec042b09a3f4b235de6e26d2baf1388be3e36d1f89c259f3248cebb948704",
+            "freeform_cov": 0.0382,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_008.png",
+            "thin_sparse_sha256": "e48dd53fbe44dd46b6951e4a73084ba04ae9a5daf760e46810ca518a007287e0",
+            "thin_sparse_cov": 0.0214
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_008.png",
+            "image_sha256": "0720fd925c44bc097d0c144f80868b0f673a227b62b449bdb47f06a11b61cbb6",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_008.png",
+            "freeform_sha256": "20b51a1e2adc4a875cca310ffd91d0579ee36f034a7a8e53eef0064d4a9d1af9",
+            "freeform_cov": 0.0383,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_008.png",
+            "thin_sparse_sha256": "c2d503b230b8a6564afbcabe7a069b89fe14b9cf81de73a83e7e69a2d33a4190",
+            "thin_sparse_cov": 0.0254
+          }
+        }
+      },
+      {
+        "id": "dev_009",
+        "source": "0810.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_009.png",
+            "image_sha256": "c0de4211937560878b29a5c3052520dd33a8bf85b82d58a5fac69a218cf49423",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_009.png",
+            "freeform_sha256": "1ff256e120c4e60ce6d85cc0440f4bbecbc741fb39700e70959c06656711f00b",
+            "freeform_cov": 0.0916,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_009.png",
+            "thin_sparse_sha256": "24614dedc4a3f5c0a1283d8968cebbe359fb80fa2296c52c13fe51988c86a73b",
+            "thin_sparse_cov": 0.0339
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_009.png",
+            "image_sha256": "342056db5e3f14d0360fce0cb08ce994b2f72bc653078c2feac8056c158d50b0",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_009.png",
+            "freeform_sha256": "93d03acd795866df82ca0a3321ec2f91669be597264487ad93b7ed420b14b918",
+            "freeform_cov": 0.0916,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_009.png",
+            "thin_sparse_sha256": "15fb46a8a93b4a7c2b4286496eacff4e4b42fdddf33eec47d4d1f0763643c0a0",
+            "thin_sparse_cov": 0.0174
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_009.png",
+            "image_sha256": "0bee8c07d4d265345f87ac9a16a1d9a8f8e81f203c88f4ad74c0f87be807649c",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_009.png",
+            "freeform_sha256": "8bd7df6548f180d9c957ac1dd6325a3c037af1ec7e38c0834d1480d2fb2da3a6",
+            "freeform_cov": 0.0916,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_009.png",
+            "thin_sparse_sha256": "c2823b76313c9f664c1576fab690efde42b687900bb6e560f2322c8b91132319",
+            "thin_sparse_cov": 0.0284
+          }
+        }
+      },
+      {
+        "id": "dev_010",
+        "source": "0811.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_010.png",
+            "image_sha256": "2fe886d7bf47de19d765b364729d26fd4b0fbff0ca627d1c6d94a3d29b68579e",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_010.png",
+            "freeform_sha256": "fd314a6bd3b9815721593edecaa175964589aefed982b07fe1e8686db3023606",
+            "freeform_cov": 0.1348,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_010.png",
+            "thin_sparse_sha256": "6bec67ee001b585e10bc68968326f2fc96abf22ce1dff59e5ab582bcdbb04dd3",
+            "thin_sparse_cov": 0.0403
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_010.png",
+            "image_sha256": "0ca2a88a53557b5118cefcd7043fd8dad9c08d93b02cef0799bf473ccf20b30b",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_010.png",
+            "freeform_sha256": "821dbad5f8c1e7c3baf560ec8bd52b1ddcf0a6f03ad7dcdafe154425f2fe005d",
+            "freeform_cov": 0.1348,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_010.png",
+            "thin_sparse_sha256": "3e5c26a349678f9a16038a82e1577a0595d6166bdd28f4e3a82c7be30d1e28ff",
+            "thin_sparse_cov": 0.0272
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_010.png",
+            "image_sha256": "eda470256f293538e5f705049bd289e91c790509aaa35702268b91f3cff9b648",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_010.png",
+            "freeform_sha256": "05bb6c67db4b5e49fbbdd62f315469ce77969d759c43a21b400334fe4035e1bc",
+            "freeform_cov": 0.1348,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_010.png",
+            "thin_sparse_sha256": "11a7e5fad99e4c5a7f280f0e8a9bba673112ceac250f88393b191c77ee4c0a0a",
+            "thin_sparse_cov": 0.034
+          }
+        }
+      },
+      {
+        "id": "dev_011",
+        "source": "0812.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_011.png",
+            "image_sha256": "8dce96fee3159cef0eaa024c628189eda0e727da83ad35e3e3aa8858ad1e833d",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_011.png",
+            "freeform_sha256": "329531e86b03074603ab2a611aefe9754a10780b21a1f4ff0ccfc600e85c88e2",
+            "freeform_cov": 0.0322,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_011.png",
+            "thin_sparse_sha256": "c8a9b0d49dae4b36f1b5d82e7628a90b48bba853375d4a19f1d6d0182f449a82",
+            "thin_sparse_cov": 0.0277
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_011.png",
+            "image_sha256": "5df0302c68ca43e412ec601dfd8476b207caf76c0dbde6c9b7920709bc12501b",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_011.png",
+            "freeform_sha256": "03fa654fab4096599ae17d5d1a72cc473c0f6c3eb003bbeebe287998c4956f40",
+            "freeform_cov": 0.0323,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_011.png",
+            "thin_sparse_sha256": "dd165ee340352023f93db08a5620e5c365c890d0e792deb511ce27fe7f9738f0",
+            "thin_sparse_cov": 0.0254
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_011.png",
+            "image_sha256": "01668cd3fe6c832c6ebc6290e81bc5ca88b604ac7c39ba0f07be8d99ba9f974a",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_011.png",
+            "freeform_sha256": "58631452d8cdfc67fb3944c3aae6bee163136f42ad0c7c5151a665e9fbf058c8",
+            "freeform_cov": 0.0323,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_011.png",
+            "thin_sparse_sha256": "d851b079ce53aa14346211245c66e4ac22f607fa7e0456530f72bcc562202a87",
+            "thin_sparse_cov": 0.0168
+          }
+        }
+      },
+      {
+        "id": "dev_012",
+        "source": "0813.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_012.png",
+            "image_sha256": "e787030e207b57aebee0ad5635871d0cf3989637d64bf6e53a78bb6b03d16587",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_012.png",
+            "freeform_sha256": "516eb96651c2d53e6761033f38b0713af39b44ac02f7ce50b08c8242fd75cac6",
+            "freeform_cov": 0.117,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_012.png",
+            "thin_sparse_sha256": "e1e1e99f73991f25ce83172502712575edb732cee6bf08991c4e69858d2c1ab8",
+            "thin_sparse_cov": 0.0274
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_012.png",
+            "image_sha256": "8c0ee3ffa569d3d9e8eb065c3388a7503c297dd5319a73074bf8daf6721eade3",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_012.png",
+            "freeform_sha256": "da70c365328caf9128b5c46bcd0633943e9f6962281799ec735a4e3603c18c59",
+            "freeform_cov": 0.1172,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_012.png",
+            "thin_sparse_sha256": "7383fd058a63fbbdbde84f5220c7ff9c5fcec6082db461745909b226b4d66dd2",
+            "thin_sparse_cov": 0.0188
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_012.png",
+            "image_sha256": "004e944a4b010c090c76fa6df299afce9803c855a2a3700688c0b1f2eb44941c",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_012.png",
+            "freeform_sha256": "347484d23d7718183f1044b1550429e3723f7e7642cd0a74039ab0653c0e2647",
+            "freeform_cov": 0.1173,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_012.png",
+            "thin_sparse_sha256": "2103f237d5264570b31c25f182f5a297b3b10c102712a188173d0bc1c015f060",
+            "thin_sparse_cov": 0.021
+          }
+        }
+      },
+      {
+        "id": "dev_013",
+        "source": "0814.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_013.png",
+            "image_sha256": "7f9aa2d1a9da6516c7089b63e632c37882d60f99a17445200f51cce75ca99798",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_013.png",
+            "freeform_sha256": "81b281a3b5389d77e9d2fe5a404dedb5467534c3f00b80508de3ea3eb2440b99",
+            "freeform_cov": 0.0488,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_013.png",
+            "thin_sparse_sha256": "74397f9ec41aebd12d7f7b50066bcab89250edf1b943f3562802bb8e259b14b8",
+            "thin_sparse_cov": 0.0338
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_013.png",
+            "image_sha256": "f10e3d535991478688832867a9fdad798fc9a32c45414eb69c206e9c559afd40",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_013.png",
+            "freeform_sha256": "067141c6465a9152b07b6070bcdb03ed9b87fdd993893e75093cf3d328da6bc4",
+            "freeform_cov": 0.0488,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_013.png",
+            "thin_sparse_sha256": "02525d2577219bd18c0315ff4e2994ff233c79c2035aac0cd979f5bcaf373f01",
+            "thin_sparse_cov": 0.0175
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_013.png",
+            "image_sha256": "3e47c2096fb4500163b0e7825f53429a0d9ac4b72770f6506a866e2e52662284",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_013.png",
+            "freeform_sha256": "f694ea864cd7f5b944c672ef646b60b0fecc36b5e0c18d2b311e154a664599b2",
+            "freeform_cov": 0.0488,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_013.png",
+            "thin_sparse_sha256": "0b93b5aa50535c1db36b92a649300ad3831a1e928a4aba89dbc7df34412da7fa",
+            "thin_sparse_cov": 0.0363
+          }
+        }
+      },
+      {
+        "id": "dev_014",
+        "source": "0815.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_014.png",
+            "image_sha256": "5fa7355d8826613824057ce246a02889bffd210817600bb4c0976659b722e2bd",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_014.png",
+            "freeform_sha256": "a0917e9834b68d5788f5b2ea122482ea081b916d80a965a0934f04f4c213f0b2",
+            "freeform_cov": 0.0545,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_014.png",
+            "thin_sparse_sha256": "b66837eedfa326d5d2d9d5e2b4d01157b9e97edee6a0c69e33c92753345fa74e",
+            "thin_sparse_cov": 0.028
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_014.png",
+            "image_sha256": "5bf1e516de21e379f5ff47c4d70a5014b6f16ada34fa1d65b87543a17fddb99c",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_014.png",
+            "freeform_sha256": "aee70377047430fca0d29ee40705f0533cd81c574cc73c932c0c75fee467f758",
+            "freeform_cov": 0.0545,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_014.png",
+            "thin_sparse_sha256": "083be899922c28d0b2022144d6712375199d1099b1cfe0c4fcdb813f8230af1e",
+            "thin_sparse_cov": 0.015
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_014.png",
+            "image_sha256": "e984cbad99098573d9cc8c48496aa1d79dde5940bd1156df9094367ac7c8c28e",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_014.png",
+            "freeform_sha256": "cb844d0090910088680c5ffa910651b27fd86d4dde4432f08452142e89afdea9",
+            "freeform_cov": 0.0546,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_014.png",
+            "thin_sparse_sha256": "4e7807ddac9f10880564acc262ddc13e94bbd013274d211f9776810b8f62ad4d",
+            "thin_sparse_cov": 0.0176
+          }
+        }
+      },
+      {
+        "id": "dev_015",
+        "source": "0816.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_015.png",
+            "image_sha256": "af5dcf7482bf074a6a59d81aece2f3e43eca58b9bc9ea51af54fb1892869f00f",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_015.png",
+            "freeform_sha256": "fcd66fe273e86cde81706d230d28382419c2e33882d41861aa3719bb6a35a583",
+            "freeform_cov": 0.052,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_015.png",
+            "thin_sparse_sha256": "a57b32fc5e8bde9b919a26171c117e9a25cdac5831c26ec9af3a32edcbdb50c9",
+            "thin_sparse_cov": 0.0166
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_015.png",
+            "image_sha256": "77661b581cc8d210ab901e756f9b96db95b03e8017d5ff9f1399b497e0215509",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_015.png",
+            "freeform_sha256": "6d2152e31b77d259289c58c2677552c170f0930b1584e70b017a45f484ebf77b",
+            "freeform_cov": 0.052,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_015.png",
+            "thin_sparse_sha256": "a689b1941731b758ead390b7a10ebb97c27742c259aa3c180d9379651ccffdf2",
+            "thin_sparse_cov": 0.0313
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_015.png",
+            "image_sha256": "c062c0d94c93d8752d5f07cae32cdfc1669130cdc288103ce68979068d46e9c3",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_015.png",
+            "freeform_sha256": "07ecfa101e64f79301c98a501b9b1f2384882d7e6e01c867af2540f4a534b463",
+            "freeform_cov": 0.052,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_015.png",
+            "thin_sparse_sha256": "ff103bf8abf285fb3d85fe7430ddda2e8ff7cf20e9fc3a023b07315c5f3e358c",
+            "thin_sparse_cov": 0.0232
+          }
+        }
+      },
+      {
+        "id": "dev_016",
+        "source": "0817.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_016.png",
+            "image_sha256": "58e9f0616499232448d7f7e455fe23e6436fa9a476c43dd415b04a3b61977d29",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_016.png",
+            "freeform_sha256": "8355ea197c3e49d6575f0c6526222fac88acab57bd07b44777e11efec7725506",
+            "freeform_cov": 0.1187,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_016.png",
+            "thin_sparse_sha256": "6ad2b6aeaa22c96c14d5fe17c02d4ac831f17eafcce2b66d296228989bfd414c",
+            "thin_sparse_cov": 0.0152
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_016.png",
+            "image_sha256": "43dbb52dfb999026829506ed53154823afeed14b8c3043ba9d04e0d00b511c7a",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_016.png",
+            "freeform_sha256": "5afd37a10cda1cb3c58c46282d8cc701c65c05a89fa318ed27bbd9d0cc91029c",
+            "freeform_cov": 0.1185,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_016.png",
+            "thin_sparse_sha256": "331ade7adfc839994837feeb7daa75c9b6f98bdbafed375235337e1d252c2954",
+            "thin_sparse_cov": 0.0168
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_016.png",
+            "image_sha256": "2c99ae17bd78a7c98cc631583b539bc6e6eaf344fd6c63aaec8c98dcddc41cce",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_016.png",
+            "freeform_sha256": "d8a78a13ee4403dce07c1c520ef378bc3e989927023d6026d8f98c7f62ab55a3",
+            "freeform_cov": 0.1186,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_016.png",
+            "thin_sparse_sha256": "f542a4f3454ef92f1635935334d9b77288010bf2971e02da4cd78198795ea88a",
+            "thin_sparse_cov": 0.0283
+          }
+        }
+      },
+      {
+        "id": "dev_017",
+        "source": "0818.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_017.png",
+            "image_sha256": "12455f4fa8d1dc6d025bcaaf08b3ca2bf186971cd6ede56b41df4ae916b2c27b",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_017.png",
+            "freeform_sha256": "3a8396fee958c0ab82c211746309a0287740c28cf5bf1a90568de6b73807bf7a",
+            "freeform_cov": 0.0667,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_017.png",
+            "thin_sparse_sha256": "3c4bdd3f88405d81151775e91ab16963b8f30d2c602d41b637e3135e2ddd9775",
+            "thin_sparse_cov": 0.0169
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_017.png",
+            "image_sha256": "b73e02f236aad3f5fc85a9801ca8c106f7efa5807d3f53c1fde676dc89b91755",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_017.png",
+            "freeform_sha256": "36d522e91b89f0cf6eb2218908ff1367aa40f0c1ccaa2bca5f98399bbbab03a2",
+            "freeform_cov": 0.0665,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_017.png",
+            "thin_sparse_sha256": "ef365d9316503a9e16fa8f5f4c7fe1dbf416e8de5a203ff5af218498cf2b83fc",
+            "thin_sparse_cov": 0.0236
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_017.png",
+            "image_sha256": "68152b5993477b89e1c48af8bacd8a0ea8023720c525285a44021f578085aae0",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_017.png",
+            "freeform_sha256": "e4b7bbf21e166812d3da392a10bbd479f05198d6cae6763bacc816ea5701baf5",
+            "freeform_cov": 0.0665,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_017.png",
+            "thin_sparse_sha256": "df5b4cb2216eb5edb149340f6e199bbcb85ddd2336f0023983a83f0d7f3b6782",
+            "thin_sparse_cov": 0.0188
+          }
+        }
+      },
+      {
+        "id": "dev_018",
+        "source": "0819.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_018.png",
+            "image_sha256": "34d8d96ef87a7c0f73477007da722afa273aa20bf1f77521961b47248b314af0",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_018.png",
+            "freeform_sha256": "48344fb135d25c3c144c56471190780c4b6db51ee8d83740b6e46d89dc5fa67e",
+            "freeform_cov": 0.1324,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_018.png",
+            "thin_sparse_sha256": "803ffed8dc34965625ff5f7fe3a940fa9566472f99d4b7c7cd86a32143701605",
+            "thin_sparse_cov": 0.0285
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_018.png",
+            "image_sha256": "26b4e05ddcb2a713a0babb5f5f74c910c61e9cc49af39d32034735980b94376b",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_018.png",
+            "freeform_sha256": "9f26a694b5f643f08efdf90a7de470fd568731e4a4a52ff34cbb5cc65c256aa8",
+            "freeform_cov": 0.1324,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_018.png",
+            "thin_sparse_sha256": "17f5e2cc786246163b2e603e427db2577dd2e924a894308785aaf4833a22d72a",
+            "thin_sparse_cov": 0.0293
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_018.png",
+            "image_sha256": "4f855f73241db164c1c5b12da6af879955829cdf1b5ec905be70746c6d8e2cd0",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_018.png",
+            "freeform_sha256": "5c45e8a3ec477405d1ed520c9aa109d349732b6fef817ed579433674aff0e56e",
+            "freeform_cov": 0.1324,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_018.png",
+            "thin_sparse_sha256": "3d7303b5d99599031503c7ccf374dace0b5d583915d82bc67088258d50f91ea6",
+            "thin_sparse_cov": 0.0186
+          }
+        }
+      },
+      {
+        "id": "dev_019",
+        "source": "0820.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_019.png",
+            "image_sha256": "213e25572cdd25f969b982f8a714c652806582bfc69c2b804cd760126134ce70",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_019.png",
+            "freeform_sha256": "3ff398e59edaef9d14fdcaf8774532d8bc8fffa03ebbf47568e0b0c47b27b39d",
+            "freeform_cov": 0.091,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_019.png",
+            "thin_sparse_sha256": "7231d816bf19e53267b754eb34526b5507e4375e86e36b78dacdcd6123fcf584",
+            "thin_sparse_cov": 0.0121
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_019.png",
+            "image_sha256": "1981565472f4678db36d09b2a1581e4fb6f82f01bdc65dc63fcadcc66b3b97a7",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_019.png",
+            "freeform_sha256": "08ee6a2556a3a15ba49b5fb85e13e73825f6b93fc031a0316e34615065dd708f",
+            "freeform_cov": 0.0911,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_019.png",
+            "thin_sparse_sha256": "9440f6ada2f394db591533fd715861453ee84683ba3971cf73531bcd552e5c92",
+            "thin_sparse_cov": 0.0229
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_019.png",
+            "image_sha256": "7a20b5b88c1e129bde219ede89398640336b3c3348a5483b2cb718dae77e5f8a",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_019.png",
+            "freeform_sha256": "29a432e1405e875e76cf48850d84b6776d9fd04a9202d6fb989efb553ace77a6",
+            "freeform_cov": 0.0911,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_019.png",
+            "thin_sparse_sha256": "6532b60bf78865d09669f3239e80dc04bed0cb4b8d39b7bf0a3f5c3bf8796451",
+            "thin_sparse_cov": 0.0307
+          }
+        }
+      },
+      {
+        "id": "dev_020",
+        "source": "0821.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_020.png",
+            "image_sha256": "8daf32d2d10208b48b3766243ecd2e7c468a8579806aaabae06559b08abb3fb4",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_020.png",
+            "freeform_sha256": "e134b094b1e8e6b55923f5eb09145b9a58a67a68d8157591ed23b2339110ab92",
+            "freeform_cov": 0.0768,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_020.png",
+            "thin_sparse_sha256": "956362894a9f6e0b094a2fe8c7c560afa85dfcbcb08e0e3db6f808d03454ecbb",
+            "thin_sparse_cov": 0.0174
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_020.png",
+            "image_sha256": "5702f4d9dbaea5fb2d53cfbbea2eff1cd7048135276e5c2c4268a07dfe3b5e02",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_020.png",
+            "freeform_sha256": "ab487a74328032175c596bfc7a8c3cf75dc006279b417eed179b23ce387597d1",
+            "freeform_cov": 0.0768,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_020.png",
+            "thin_sparse_sha256": "3d36283b0872f1c06199d92a06c8cd94c2779612d6898f1c559f659829014ac2",
+            "thin_sparse_cov": 0.0331
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_020.png",
+            "image_sha256": "8e88d9091c32b046e59502667517f2a811cbd2c0950a0fa7bce961bf98ba791d",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_020.png",
+            "freeform_sha256": "ccb3e17a81dbd885a934b032d5bdb66f60708a68fdaaa87072127e94bdf96f9c",
+            "freeform_cov": 0.0768,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_020.png",
+            "thin_sparse_sha256": "4a7658260c0a4ee5d8cd5b8d77b7b86e6705bc4a1c17ffdf963b5720a3b38559",
+            "thin_sparse_cov": 0.0325
+          }
+        }
+      },
+      {
+        "id": "dev_021",
+        "source": "0822.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_021.png",
+            "image_sha256": "a1e2f5a9e29fc7a30886fed9ba951ca2f14fd39bc39d6899c9c7a06d354aa796",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_021.png",
+            "freeform_sha256": "de9af2622988f556561f601c82a6dad36559001016cac1083768fa7378bad12f",
+            "freeform_cov": 0.1514,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_021.png",
+            "thin_sparse_sha256": "fc74489b9cd17f35cba712115096785fd6a2dc1dead19a49e80cbbbd24c4be21",
+            "thin_sparse_cov": 0.0169
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_021.png",
+            "image_sha256": "18188bc4f29801f1196851f54a5570ca008ae46acaf701c642455dbf97a24d11",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_021.png",
+            "freeform_sha256": "199fa047615e0dfcd704f4e452b39588086507e4bec1b240dc66525e89db8656",
+            "freeform_cov": 0.1512,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_021.png",
+            "thin_sparse_sha256": "611a96fdb5d1571efb9e5558b1d05e42619eaaf7e23293dafa026bfe965af8c7",
+            "thin_sparse_cov": 0.0306
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_021.png",
+            "image_sha256": "40268e871e43751738017af5cb6c85582811cf22fcf611d9264c5b4ab47dd19f",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_021.png",
+            "freeform_sha256": "98e8774d0bbbf2a0f0253d8259bd2cf365add48e0693d6f9ba5dc9b7550595d9",
+            "freeform_cov": 0.1513,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_021.png",
+            "thin_sparse_sha256": "057125391dee71b376add87ffd61014b1d6543b124a808ba25bf6c935981a771",
+            "thin_sparse_cov": 0.016
+          }
+        }
+      },
+      {
+        "id": "dev_022",
+        "source": "0823.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_022.png",
+            "image_sha256": "1629731ee3cc0d601a34b841e19eeeb2c9054db209ee73b00280d9a940780cae",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_022.png",
+            "freeform_sha256": "0f5008218ea8825253d992765d8724d6468958d839fdb4ce3c1bc920f87cfbdb",
+            "freeform_cov": 0.1141,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_022.png",
+            "thin_sparse_sha256": "bd2cb758c3e6592fd2885c9effb35b0dd7f8989c36113b3064c9204b66056744",
+            "thin_sparse_cov": 0.0232
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_022.png",
+            "image_sha256": "bd9f9aa6beff52e3f6467dbea8c4e428a6696a93f7ccbc9852727e674d3099ac",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_022.png",
+            "freeform_sha256": "6c3a760d6c5c24637990beea22cbfbfc21d4205040ff93ef69a2a6ed7b9f550a",
+            "freeform_cov": 0.1139,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_022.png",
+            "thin_sparse_sha256": "c8e2a314c31f0f2c0bcdcd595aed59c6c19d0b5c09b4ed7944cb485b50fd0fb2",
+            "thin_sparse_cov": 0.0318
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_022.png",
+            "image_sha256": "4c42362e764e0d1766f2f15cd8e4e3feabfd1bbd5236fa10364e9dab6445873a",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_022.png",
+            "freeform_sha256": "fe615034406724fd7001c50583dd0eed60e265dee6c6ede966063566c8102452",
+            "freeform_cov": 0.114,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_022.png",
+            "thin_sparse_sha256": "dfb647f92d641096830dbd5b6a7922400ede67eb286018cb80e1e3b13dcfdece",
+            "thin_sparse_cov": 0.0199
+          }
+        }
+      },
+      {
+        "id": "dev_023",
+        "source": "0824.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/dev/512/images/dev_023.png",
+            "image_sha256": "7bd2d42ca8479c697cc938b61d028cdcbd9e9ad00aa89e573a929afd6f12bb2e",
+            "freeform_mask": "data/prepared/dev/512/freeform/dev_023.png",
+            "freeform_sha256": "6e087af457a171717a00f7c5d4d62cce35178584f5b80e17690fd0d354139b96",
+            "freeform_cov": 0.1132,
+            "thin_sparse_mask": "data/prepared/dev/512/thin_sparse/dev_023.png",
+            "thin_sparse_sha256": "3be53afc66352b5164984137f4703279b99dde15a4ae3aabacda87a24ffda2af",
+            "thin_sparse_cov": 0.0139
+          },
+          "1024": {
+            "image": "data/prepared/dev/1024/images/dev_023.png",
+            "image_sha256": "979c509587dd86ee444b28992eca1a46851b35144218ba002cb914003da57d20",
+            "freeform_mask": "data/prepared/dev/1024/freeform/dev_023.png",
+            "freeform_sha256": "6efc6813f54afe2b1775c1bd832f2c45f51cedca01f90f2ce4a44a2a26f81831",
+            "freeform_cov": 0.1133,
+            "thin_sparse_mask": "data/prepared/dev/1024/thin_sparse/dev_023.png",
+            "thin_sparse_sha256": "1bff8ca525dfc8c35fa58a123873d46ce98b973e4dbd1d56add6dbc2511e27bd",
+            "thin_sparse_cov": 0.0418
+          },
+          "2048": {
+            "image": "data/prepared/dev/2048/images/dev_023.png",
+            "image_sha256": "909c0ab3a2af5167da83f61022ab7eaa85d2fb2bd11c2ccf745ba2d304417eac",
+            "freeform_mask": "data/prepared/dev/2048/freeform/dev_023.png",
+            "freeform_sha256": "c560f3d2b3f22b61c552ff119cee158c2fb5da2eb11bf515d07ee88c4ca55ac8",
+            "freeform_cov": 0.1133,
+            "thin_sparse_mask": "data/prepared/dev/2048/thin_sparse/dev_023.png",
+            "thin_sparse_sha256": "98568f9ba333824d082eab41ac09617835133a96ae8f1e4cbb2409dbfdb02378",
+            "thin_sparse_cov": 0.0349
+          }
+        }
+      }
+    ],
+    "test": [
+      {
+        "id": "test_024",
+        "source": "0825.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_024.png",
+            "image_sha256": "aae86a155ac8eba91a87617c632dca5f04096bffefcca298a407c8508f14c6c9",
+            "freeform_mask": "data/prepared/test/512/freeform/test_024.png",
+            "freeform_sha256": "b0a45719851d73784f73f8836d7f5da0dc59404f924dfce594c8e706993c4fc0",
+            "freeform_cov": 0.1481,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_024.png",
+            "thin_sparse_sha256": "e765697c06bacc9d88895f9230d7dcd78367c822e094af31a7ec187467e3f856",
+            "thin_sparse_cov": 0.028
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_024.png",
+            "image_sha256": "2c55f2fb7ac509b9047e9036b3815464240160812154f6b48a3aa0260b45d713",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_024.png",
+            "freeform_sha256": "8c3978077b383e8a75478e5a175f3665acce9d665049a7a21373b2197731ee32",
+            "freeform_cov": 0.1481,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_024.png",
+            "thin_sparse_sha256": "f1d1bf632d9b4d49f2954d13b2148d0fdd3cbd868e7c3854ab52e1c2d56ad801",
+            "thin_sparse_cov": 0.0318
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_024.png",
+            "image_sha256": "2e663494b1db2299898b580158483606c9d7f9c1d929f31282712e31dd7118b4",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_024.png",
+            "freeform_sha256": "ca54784f32147c9fd07d7151d4a4a56ae5c4bf6a8b8873acf7395bec2167b7fe",
+            "freeform_cov": 0.1481,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_024.png",
+            "thin_sparse_sha256": "8ca8a7884bc6db2ec79d91123a093d64f9c941f3d8e71c61fe04cfdad7a87f05",
+            "thin_sparse_cov": 0.0184
+          }
+        }
+      },
+      {
+        "id": "test_025",
+        "source": "0826.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_025.png",
+            "image_sha256": "6217453e041b9ecb22b7a4e7467241365fc7dce143dd41a7366c6f837e65a03a",
+            "freeform_mask": "data/prepared/test/512/freeform/test_025.png",
+            "freeform_sha256": "6c2e3ee87fc8b53c63fa3979e79ccd4531aa4c70c43943a7feeb9b98928113e4",
+            "freeform_cov": 0.0251,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_025.png",
+            "thin_sparse_sha256": "23186b553e542d980457ed5557e2ae06419e4464b440ed44c541f12940cb02bc",
+            "thin_sparse_cov": 0.0341
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_025.png",
+            "image_sha256": "3ad34c6175a3319ef159de2a8e2336d09927e474e4ae2d2e82f565f28d619543",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_025.png",
+            "freeform_sha256": "686e1620b4f0d97ee4cb9ee2ef3eed111ba113f513bcc67732f49fbcda8b3fe9",
+            "freeform_cov": 0.0251,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_025.png",
+            "thin_sparse_sha256": "82c9fe6d1f4d8214d7f794c2c86b741c9e823300996cba51f8f310498f4271bd",
+            "thin_sparse_cov": 0.0147
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_025.png",
+            "image_sha256": "86c29260fa2a80624e0827b86850debb69d3c1cfb803d084fa4fdcc055b3909b",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_025.png",
+            "freeform_sha256": "55d7c0b45a82393c7f2ccae3fd097d0a9d18a9e8fde547b2da380294852ec44c",
+            "freeform_cov": 0.0252,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_025.png",
+            "thin_sparse_sha256": "ced68de764e7dc5bd89ccadfedf2029f31b1345aa2448f720c78ed959037c645",
+            "thin_sparse_cov": 0.0225
+          }
+        }
+      },
+      {
+        "id": "test_026",
+        "source": "0827.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_026.png",
+            "image_sha256": "14fb1fc0ec81551a5ef6afbe18002a6ef45fde7d998794832b8a9b295c2afaa2",
+            "freeform_mask": "data/prepared/test/512/freeform/test_026.png",
+            "freeform_sha256": "5be920967ca248f2736dec6e06e84ef72b6c8e18b278c2ef7e374813b67eb9f8",
+            "freeform_cov": 0.0633,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_026.png",
+            "thin_sparse_sha256": "9e2742e334a24c83383636ef108240be59d86e4494e83015157d3474a2e64f80",
+            "thin_sparse_cov": 0.0245
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_026.png",
+            "image_sha256": "770b986a04e43d9a625824204b34e35a314c1046d01405ec26f02ebd9eb1eba1",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_026.png",
+            "freeform_sha256": "fd0c47a54997d54b55683e4d2d6ec38c399c88b09434e6e8b0a32ebb18cae765",
+            "freeform_cov": 0.0629,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_026.png",
+            "thin_sparse_sha256": "9815ad88630dc010e8709976231d97771ec68ff3383ce4ae0677bb73122a52ab",
+            "thin_sparse_cov": 0.0153
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_026.png",
+            "image_sha256": "2ecdafad67e6f7e4a871f78926c86c8d5eb75e7fa78e145d98aec217f599ef5c",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_026.png",
+            "freeform_sha256": "20a072e1806253993cc66fded299efc8816384e897ffa2ff71495e3fc50bffb7",
+            "freeform_cov": 0.0629,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_026.png",
+            "thin_sparse_sha256": "8f6fc1cf138f2512dab8322387ef1574d7b6412fd7b9bedc8b6036de3b5a6b9d",
+            "thin_sparse_cov": 0.0159
+          }
+        }
+      },
+      {
+        "id": "test_027",
+        "source": "0828.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_027.png",
+            "image_sha256": "e58a2970d780c1e71de882cb4e1bf2f93683438cfe48f89d624c42d093e1d058",
+            "freeform_mask": "data/prepared/test/512/freeform/test_027.png",
+            "freeform_sha256": "e06485f54158ae3d4a79994987674a01ab3b8aa5d78e4d4a925631402cc11bed",
+            "freeform_cov": 0.0629,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_027.png",
+            "thin_sparse_sha256": "0b4f7e14fae953de3f4970ef583f237096d2bbff7e6e2c7fd69a353c92c1dcc8",
+            "thin_sparse_cov": 0.0256
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_027.png",
+            "image_sha256": "b97585669304b43305cb1d810de23aba1f498a83373f332cd100af899509e327",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_027.png",
+            "freeform_sha256": "514f4dfc5496e109f07d707cb080108215a5337ad734587f032da2ef5b0589a3",
+            "freeform_cov": 0.063,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_027.png",
+            "thin_sparse_sha256": "dce9a963580e5cd0b356177b55d3936275e9b65bc913d7bf140a6fa8731f7714",
+            "thin_sparse_cov": 0.022
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_027.png",
+            "image_sha256": "6f82694066d048b9f5aa1289ae70a486f03d2fc584547bb77747e8ac3563cdf6",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_027.png",
+            "freeform_sha256": "a5dd107c2e87d2aa1a7b7140b4920561b4e2aba5008257bda897cc79cd0dce9b",
+            "freeform_cov": 0.063,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_027.png",
+            "thin_sparse_sha256": "c35491a43af97f221ee3a2f7f3ccbe93dd377910ac7bd9701d37132075f1869b",
+            "thin_sparse_cov": 0.0253
+          }
+        }
+      },
+      {
+        "id": "test_028",
+        "source": "0829.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_028.png",
+            "image_sha256": "038a0b7c6b2a3e41c19d9ba0669caa3fd634821298aff60362443e28a8fae025",
+            "freeform_mask": "data/prepared/test/512/freeform/test_028.png",
+            "freeform_sha256": "81e842315a9446d4cecc0399c366423713d459cd50cf3b158043137700365734",
+            "freeform_cov": 0.0537,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_028.png",
+            "thin_sparse_sha256": "4c60f594e8412ab97613d9925250fb53dcf30530c789d0b5e3944db7138e39c6",
+            "thin_sparse_cov": 0.021
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_028.png",
+            "image_sha256": "985b6b21c1280d0dabbe37df3e06e414a977c6c11479eba0940337d76d7467c2",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_028.png",
+            "freeform_sha256": "e278f2b2f643175bfd55f7b6ba3db9ce94fb7e574ec559a13035ec8a9a6ab308",
+            "freeform_cov": 0.0537,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_028.png",
+            "thin_sparse_sha256": "e027d7de72d7fe40d102a0718a84f83d11e411456db1860648cb67c87fb98b8d",
+            "thin_sparse_cov": 0.0224
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_028.png",
+            "image_sha256": "506f980ed0e4ba25ee3b90c04b0bd0ea1bf8d817db7b243582db2d595cf542fe",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_028.png",
+            "freeform_sha256": "2936cb74613b1dce3681d55592b63fd491e322fa791492c26392545cdf86da62",
+            "freeform_cov": 0.0536,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_028.png",
+            "thin_sparse_sha256": "a4da7ef0817e0af92a75cf6ed6e09870ffa4b12a42f3bd0e8d4174418c3936b2",
+            "thin_sparse_cov": 0.0128
+          }
+        }
+      },
+      {
+        "id": "test_029",
+        "source": "0830.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_029.png",
+            "image_sha256": "f3f5ec84d552bdf553911f6e3a9d27203d794c88274191048bf30ae1e22bc800",
+            "freeform_mask": "data/prepared/test/512/freeform/test_029.png",
+            "freeform_sha256": "352fc8859721addfe5a6c625b4e37caa0594cb77307866457c3ab92706dcc6a6",
+            "freeform_cov": 0.0756,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_029.png",
+            "thin_sparse_sha256": "beb53f957769cfb350fafd97127afb96e3ade713a7170f03531a851ef3292730",
+            "thin_sparse_cov": 0.0358
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_029.png",
+            "image_sha256": "13b7ccbab70f8a11bdddb8a9ab51fa4802ca7d6a72b693d5d3568568ed50c40e",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_029.png",
+            "freeform_sha256": "535b4752434b77d1ecc05c8962aeb8cc177a80b8e11451ff6a1cc8d9182a8ac4",
+            "freeform_cov": 0.0755,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_029.png",
+            "thin_sparse_sha256": "00fdc7c71a85b1815f5eae944d12b1155163a01d414b3c1c9f45e7e435b19074",
+            "thin_sparse_cov": 0.0209
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_029.png",
+            "image_sha256": "4bf754d4b8e9f37b6ad1917f15c1e7088d3a3a02b2287805c942e8f11d97fe9b",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_029.png",
+            "freeform_sha256": "14ee8a2b8faf2fdc5e9148b817d2b9dc24968ef742006b349fa33b3480a883bc",
+            "freeform_cov": 0.0756,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_029.png",
+            "thin_sparse_sha256": "4c92a8d437bfd377db471f17974f9ca3d7be8bc30919be8e731409fb47b0b254",
+            "thin_sparse_cov": 0.018
+          }
+        }
+      },
+      {
+        "id": "test_030",
+        "source": "0831.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_030.png",
+            "image_sha256": "5d648b070590d3559c50a4154e64e0d1c95c9e8af00034cf9d4613589df8af00",
+            "freeform_mask": "data/prepared/test/512/freeform/test_030.png",
+            "freeform_sha256": "2f991963f49646344bfdbae6eea6668869aeddb5dc4084bfea91100dcfeb52d7",
+            "freeform_cov": 0.078,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_030.png",
+            "thin_sparse_sha256": "75ae8df525990e517b49518938222521ae187c2a7b68056c5473fe4108a9b68e",
+            "thin_sparse_cov": 0.0322
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_030.png",
+            "image_sha256": "cfece3104304420b427659f685a10c355e3787767e2dbc1795986c5db34db39a",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_030.png",
+            "freeform_sha256": "ad5b50a4112c8dc7f376c76dcbb4c498d8fe163da652ebde8da381d95ad5f7eb",
+            "freeform_cov": 0.078,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_030.png",
+            "thin_sparse_sha256": "3a7d4731d57c66460581cd82f05aa0f15fc19d1c1b4f4f60f9610f8d5ec474ea",
+            "thin_sparse_cov": 0.019
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_030.png",
+            "image_sha256": "dfb34432440843d9deb6898dff21d77720937728f71ae6162fcff5ca6ce945fd",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_030.png",
+            "freeform_sha256": "2d58811dbea1f5e8da7c353ee25a228524c0513c004e02939ee58b6b11424620",
+            "freeform_cov": 0.078,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_030.png",
+            "thin_sparse_sha256": "8f602e751afe1999aeb7f4a7ac173266a9f95e70c6acdf23b86c3bd92c3e876a",
+            "thin_sparse_cov": 0.0345
+          }
+        }
+      },
+      {
+        "id": "test_031",
+        "source": "0832.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_031.png",
+            "image_sha256": "eedc5a2153ba7e227f5b67e4720a8ef6f0bf1e1ff0918670993cdf8e12b9267a",
+            "freeform_mask": "data/prepared/test/512/freeform/test_031.png",
+            "freeform_sha256": "a622ea665144a1a86394ab3ecfde99eccd49d1d053c29f4fa8b8fc6a9faaff2c",
+            "freeform_cov": 0.0889,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_031.png",
+            "thin_sparse_sha256": "b05a0e414e84f861d663084bceaa0e5ce1f2ece3fb30490347ed3f692b9a8d87",
+            "thin_sparse_cov": 0.0173
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_031.png",
+            "image_sha256": "d75a4437b523b31c69d40c0144067661944992569466eac2dc2028a365aabcbe",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_031.png",
+            "freeform_sha256": "bc19b04cef7e24938d35cf7c852c614cec9abb371d66d41d65386833fe82abaa",
+            "freeform_cov": 0.089,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_031.png",
+            "thin_sparse_sha256": "2e481ad1e4cf2b58110cc9f4f2aedba64d3fc1f117b136759fc7bceb6d2e9ba6",
+            "thin_sparse_cov": 0.0292
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_031.png",
+            "image_sha256": "74490eab4cd57b20a8f6d237830699653d098cd16590b28ad3f6afe900a5822d",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_031.png",
+            "freeform_sha256": "dc2ef5fc5c3b76987643fabec3dbf3b5ec065f737a08d3942465b26c95129044",
+            "freeform_cov": 0.0889,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_031.png",
+            "thin_sparse_sha256": "3b6f5a2bcfbe89276c83d5a4089daeda811289a762c632a37209149d0329e2be",
+            "thin_sparse_cov": 0.0235
+          }
+        }
+      },
+      {
+        "id": "test_032",
+        "source": "0833.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_032.png",
+            "image_sha256": "2311e0d949a21ed0a6546fac54a4366269fbc214f8796b90fb763b25da6ce783",
+            "freeform_mask": "data/prepared/test/512/freeform/test_032.png",
+            "freeform_sha256": "02038f972f6b826aa950d8279d4e5e5102545d18610b3af171e5ae7f12b50849",
+            "freeform_cov": 0.0459,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_032.png",
+            "thin_sparse_sha256": "f43f284b505a9101d645a7635af40cac0051652c8488e0f99ce2e077a61a331a",
+            "thin_sparse_cov": 0.031
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_032.png",
+            "image_sha256": "aaff4bf2f666707f6ef71e886555874424fbe6a9010ff60225385ae9609180bc",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_032.png",
+            "freeform_sha256": "c9846e725b822d5d4f01982a6f6400fcfdee45992fe22f026513113a78ff5103",
+            "freeform_cov": 0.046,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_032.png",
+            "thin_sparse_sha256": "276b3bfbd15ce6e80beea77feae12f5783da62dcacc992a1901030581c1287d7",
+            "thin_sparse_cov": 0.0292
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_032.png",
+            "image_sha256": "7b2de25202f5972a3b31986a42bc58513feb28fa2d16430fce21f359c7432a40",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_032.png",
+            "freeform_sha256": "abdb125612944ccde23b6119caf33f9d4f0159569994d77b77f430bd0d6dc91e",
+            "freeform_cov": 0.046,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_032.png",
+            "thin_sparse_sha256": "b408ea1fbf1ef9b6d8087e87f35f87dd094b6d4241424b3bd8e11b4c10f1ff90",
+            "thin_sparse_cov": 0.0274
+          }
+        }
+      },
+      {
+        "id": "test_033",
+        "source": "0834.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_033.png",
+            "image_sha256": "afacebeee2be63dadabdf3217c5705fe9add902e252028a2b18257e2fcdc9eeb",
+            "freeform_mask": "data/prepared/test/512/freeform/test_033.png",
+            "freeform_sha256": "ca5c57970dd2465474ce3c0dc70c60210c19a1902bf4fd0c779fcc68b241296b",
+            "freeform_cov": 0.0702,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_033.png",
+            "thin_sparse_sha256": "7c6870d0dbe02da2b187c05d344ae6b21c643578825ae516dbeed1c2f7942a02",
+            "thin_sparse_cov": 0.0324
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_033.png",
+            "image_sha256": "05684a378e0e454ee06ae67cdcfae6985c44e570bf2ff319c92a7f5984c7fb2b",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_033.png",
+            "freeform_sha256": "5234ef7a959802d15216f4564ce682bffb8762a36c288fac0409394122b1d0d3",
+            "freeform_cov": 0.0704,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_033.png",
+            "thin_sparse_sha256": "069aff0a1d0db2f0a54c384954ef3e917e3e6b3301799fdf8b8edafaafea9d13",
+            "thin_sparse_cov": 0.0322
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_033.png",
+            "image_sha256": "06fb492fd16eeef23c3a5183cb4775bebe5395403ecbabcf43f2daf9460e0e45",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_033.png",
+            "freeform_sha256": "e356aec43e94a5f9023bd552e2173fa425f7089bd445bd33f7d40fea60051e52",
+            "freeform_cov": 0.0704,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_033.png",
+            "thin_sparse_sha256": "92ec83bf78b86fa2643cfdf50b00b4927a0694e2a436f1609a25027e5d095f68",
+            "thin_sparse_cov": 0.0271
+          }
+        }
+      },
+      {
+        "id": "test_034",
+        "source": "0835.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_034.png",
+            "image_sha256": "7ac482f53c192c54bfaf7464a715af43d11c5546aa17f65481ced8318f684cda",
+            "freeform_mask": "data/prepared/test/512/freeform/test_034.png",
+            "freeform_sha256": "a9932e17527fe2ab57b19a661b5d9ee22e13696a76c4bf049d5031b1d5720211",
+            "freeform_cov": 0.0369,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_034.png",
+            "thin_sparse_sha256": "63f03edecfba600c82c1bdd730639100b241fc2495efbc9d323d5d2034b532b8",
+            "thin_sparse_cov": 0.0266
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_034.png",
+            "image_sha256": "2fc5ac40c05babea799d057431597d041fb9046c42fb117efd0da97665d1fc5c",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_034.png",
+            "freeform_sha256": "798a27e27d39f145d579f5ba41f3493316f9f793d2fb4e53a682ac1a4e08a468",
+            "freeform_cov": 0.037,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_034.png",
+            "thin_sparse_sha256": "6a1b8c976b0d3973a6e0bc6d12f2f61c36bf995efcf3ef6795ea39943043c756",
+            "thin_sparse_cov": 0.0119
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_034.png",
+            "image_sha256": "2c88dcb37bd3646e7fca5cbc7e2143b3f0a53a81deb907958837d1b25984b04c",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_034.png",
+            "freeform_sha256": "f3777a990b7b3cb51956cff4d56040e4b3286a87f442474ec3e4c6ef32575fd5",
+            "freeform_cov": 0.0371,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_034.png",
+            "thin_sparse_sha256": "b8b936e8943710d8f9840239be21a83b3179225c5bf428b9e0f9f06edcff33eb",
+            "thin_sparse_cov": 0.0209
+          }
+        }
+      },
+      {
+        "id": "test_035",
+        "source": "0836.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_035.png",
+            "image_sha256": "6045186fe322108fac94102ec6741cf97c081e2938e702bff19f76e956ebd062",
+            "freeform_mask": "data/prepared/test/512/freeform/test_035.png",
+            "freeform_sha256": "68b01b046cd23f4711cb9428b220103b050956f88798c0fedae623c2c5662a21",
+            "freeform_cov": 0.062,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_035.png",
+            "thin_sparse_sha256": "9fda31481a40d82c6cdc26b363a16670764b2476add86d4eacd164f2a9bcc5e3",
+            "thin_sparse_cov": 0.0156
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_035.png",
+            "image_sha256": "270c82e26a415789ada4ed9ad1661ff0e631218dc96201f10959f3f35dcc4aea",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_035.png",
+            "freeform_sha256": "cefae67e756b14ce9e7523e01ad75259abd41b16bf6096d478a997dfe1ad1bcb",
+            "freeform_cov": 0.0621,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_035.png",
+            "thin_sparse_sha256": "91feb527db752c909e79301ba036575e1d8a07288223e9326d49dc683d05701d",
+            "thin_sparse_cov": 0.0253
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_035.png",
+            "image_sha256": "e85636bff864d737b7b32b6857731b5061f98e070137c2d791e0a28bce2460f2",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_035.png",
+            "freeform_sha256": "2c0937e77d1afa559480798f33e1f314b526a32bdb8b6bcad9592e482248ebe9",
+            "freeform_cov": 0.0621,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_035.png",
+            "thin_sparse_sha256": "262e70fa50ebed81af5d9e2ebc7116cc73b732a5b7b5d8abbab8288f670285a8",
+            "thin_sparse_cov": 0.0185
+          }
+        }
+      },
+      {
+        "id": "test_036",
+        "source": "0837.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_036.png",
+            "image_sha256": "eda8af1789ddfa7de42908c48014d0475dbad1c8a296734e62033c16b1b4516c",
+            "freeform_mask": "data/prepared/test/512/freeform/test_036.png",
+            "freeform_sha256": "58bf205b16614bfb2cf4b9ec7a3e9625fd07c3d965b5da2e3b59290824b5e702",
+            "freeform_cov": 0.0864,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_036.png",
+            "thin_sparse_sha256": "bb118ac27f9aa4de0e179cf9518ce7d0d52fe4a8b7fde11b949cb538deaa58a0",
+            "thin_sparse_cov": 0.0236
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_036.png",
+            "image_sha256": "cdd99978327bc5a86ec185a821da340ba94e6704a6fad8e9a163409ecd504fa4",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_036.png",
+            "freeform_sha256": "8f2268b072544caf885d935c059e4f4facdb5ab3d2bba59db4b95d9cc27428eb",
+            "freeform_cov": 0.0864,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_036.png",
+            "thin_sparse_sha256": "3e09df8f9c57c3ff475c3a1e2d4aa2e9d67592bc362494e53a68581f84c0a3fd",
+            "thin_sparse_cov": 0.0199
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_036.png",
+            "image_sha256": "2b1d3be5962a990a9f90fe1a0b9f40ba203f8b30eeb8c5e03a1e5e61ecf50d83",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_036.png",
+            "freeform_sha256": "05498fc34b8f778fa45976a27e3b8757c2224bb554c0b01a070646e5ed1796c2",
+            "freeform_cov": 0.0864,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_036.png",
+            "thin_sparse_sha256": "9fdc8f9c7df6515e0bf3b02908a010a6f71a58e1c738113b40cbf179d09569af",
+            "thin_sparse_cov": 0.0336
+          }
+        }
+      },
+      {
+        "id": "test_037",
+        "source": "0838.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_037.png",
+            "image_sha256": "8aad1ea4530d471fe2d7fde524cbe295f96607939a14a8d6c75f0b8dbd362ed2",
+            "freeform_mask": "data/prepared/test/512/freeform/test_037.png",
+            "freeform_sha256": "78c3e0f3aef4a7bec1e17719e30d3fa860d1cb92eaeb648438c2809f488d47e0",
+            "freeform_cov": 0.0552,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_037.png",
+            "thin_sparse_sha256": "bd1fb9c7c341b96cea95d012a836301cd5ee8059cfd2fc76cc16be7eb8f6d89c",
+            "thin_sparse_cov": 0.0109
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_037.png",
+            "image_sha256": "f09e25a8a1734a262ce69c91086b5e714cac7219c37aff9c177c407ae6c8d813",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_037.png",
+            "freeform_sha256": "47e0e498827feb597475e361c37560e1e2380793e7dafcb104c1e05e6eb9fac3",
+            "freeform_cov": 0.0552,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_037.png",
+            "thin_sparse_sha256": "08d43b4794d22d6a8a3156a67c5afba8f577b11803a9c52c4ef2e743b9a9b474",
+            "thin_sparse_cov": 0.0213
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_037.png",
+            "image_sha256": "3177e459a194b8f3ce27dbe0bd495b0ce722e2c4e586b795fa692b919d3dcf78",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_037.png",
+            "freeform_sha256": "4a87607e3d77a2932ba0fab6057212219f71db63f4e767e041e203e53a6f9727",
+            "freeform_cov": 0.0552,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_037.png",
+            "thin_sparse_sha256": "3251fb89641b2a7b3cf0e4f7874c67bc9e07eb3b480a2d626cdc1a911e002ac5",
+            "thin_sparse_cov": 0.0188
+          }
+        }
+      },
+      {
+        "id": "test_038",
+        "source": "0839.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_038.png",
+            "image_sha256": "12a4a763e190644d4f52b585cc08f8116a22237d73d48d33e14883de28b5a229",
+            "freeform_mask": "data/prepared/test/512/freeform/test_038.png",
+            "freeform_sha256": "5a30d1a142ebfe47ea7a65cdb8dfa9a1552cd79445fb57d8e1af86cd06fd756a",
+            "freeform_cov": 0.088,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_038.png",
+            "thin_sparse_sha256": "b5c29446a605faef7f32173a5757385a33184ff020be8c5f53f1fbdf3955903e",
+            "thin_sparse_cov": 0.0239
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_038.png",
+            "image_sha256": "dcf839da9784b7a2cde0c2b22677485753ea286ac2732333db41155281a4ed7f",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_038.png",
+            "freeform_sha256": "2412a11e28921d5d391bd0874a449bb86051defbf0d411449c3a162a360b8efc",
+            "freeform_cov": 0.0882,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_038.png",
+            "thin_sparse_sha256": "ec564db886650e746b3684c180b47026b78dac12a35db0253404bc45fe212adb",
+            "thin_sparse_cov": 0.0267
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_038.png",
+            "image_sha256": "31c2094fe66e2d5e5e8f534676c249f822da6362e797af8448d8bc17adee83b2",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_038.png",
+            "freeform_sha256": "0a986d09416071340ab5a746338b0a28b3a7b8db98e42b2aaaa189b354087e97",
+            "freeform_cov": 0.0882,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_038.png",
+            "thin_sparse_sha256": "12d7a76f1701ec384ce709cadc126fe95760d3cf3bcccd063e38af6457bd74ef",
+            "thin_sparse_cov": 0.0176
+          }
+        }
+      },
+      {
+        "id": "test_039",
+        "source": "0840.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_039.png",
+            "image_sha256": "f459bd80e7400b113d0190620a0489b19d87a554a87fe8c369298167a375f2ec",
+            "freeform_mask": "data/prepared/test/512/freeform/test_039.png",
+            "freeform_sha256": "b45139eb73c0bb5995a330da33109570c173df32ff3945307a8f02a475baebff",
+            "freeform_cov": 0.1586,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_039.png",
+            "thin_sparse_sha256": "5a9312ca4e3c32c656d45fb3070b9414c38044202f98725118f460907c3914f8",
+            "thin_sparse_cov": 0.0263
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_039.png",
+            "image_sha256": "cab3330d8a44760cb5ec908fd413d61b38b06b4f45ca23fff5f25bd0822cafab",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_039.png",
+            "freeform_sha256": "af92fe91a03752e2cc1d3e732f6ea79912711612763fcfd63f3445ea1ce221e7",
+            "freeform_cov": 0.1591,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_039.png",
+            "thin_sparse_sha256": "e006777cf31458f3a6b1f691743335b90ff0e7c64cf49b5eac42505f970546ab",
+            "thin_sparse_cov": 0.0283
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_039.png",
+            "image_sha256": "8032f44c04e0baed39177df38c9169f2851e4ce4ffe5eb98c80219fd9efc5cde",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_039.png",
+            "freeform_sha256": "fc3f117be8b17d6a520bc2c422579d194d7eec60dd52ec763493212e34931c5f",
+            "freeform_cov": 0.1591,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_039.png",
+            "thin_sparse_sha256": "d076e33ddd8ef884a5cf3eea90c5e34116e62ef01cddfdc9edafd1abe03cb5fa",
+            "thin_sparse_cov": 0.0204
+          }
+        }
+      },
+      {
+        "id": "test_040",
+        "source": "0841.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_040.png",
+            "image_sha256": "e4a6e2e483f06f2a79a759fa7e196689b93195acb03e71b812817ebb22a2dae3",
+            "freeform_mask": "data/prepared/test/512/freeform/test_040.png",
+            "freeform_sha256": "f1343999c7bf5c38842f98e932a0c5338af90ff5836a2f8c7620b2b7a983d2f5",
+            "freeform_cov": 0.0451,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_040.png",
+            "thin_sparse_sha256": "94be3af989a6ece99094856b34839ee86faf4dc2f8a2d712039fe7fb53083cd6",
+            "thin_sparse_cov": 0.0332
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_040.png",
+            "image_sha256": "37a6ab4e2a5ebd1d8242b86cfee1ca68a7071a1cf8082abf1d52220660c7e20b",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_040.png",
+            "freeform_sha256": "c0730fb0f6fc9864787e7a38de96fca7ee342b6bfc60e80d9cfa0aaebe9b0658",
+            "freeform_cov": 0.045,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_040.png",
+            "thin_sparse_sha256": "db9e5155c0d7010d311d625e2cb512da43b3c53f066206f3b5e00b31f96c6639",
+            "thin_sparse_cov": 0.012
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_040.png",
+            "image_sha256": "263a123689b7ad96fd15749d35160b895fa6fe35e42107ba096af8333e070c88",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_040.png",
+            "freeform_sha256": "8e814e8c6ad75854f96663dae42743fb9d62994f9d0926e63bbee7d45faf4f28",
+            "freeform_cov": 0.045,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_040.png",
+            "thin_sparse_sha256": "9be8a3dbe822cee3b6e99080db21ebbcd9ba65ce224b1cd01dfe3da3f1b39c16",
+            "thin_sparse_cov": 0.0174
+          }
+        }
+      },
+      {
+        "id": "test_041",
+        "source": "0842.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_041.png",
+            "image_sha256": "53db2775833237d7024fa92f366b25fac8acccc7d991687fb850e5f4b44b1463",
+            "freeform_mask": "data/prepared/test/512/freeform/test_041.png",
+            "freeform_sha256": "a2753d0cd7931805c499bae2ecd17f915debadae68769b8a86c84604d30929f9",
+            "freeform_cov": 0.1241,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_041.png",
+            "thin_sparse_sha256": "26876be44807accba837f8d87e3b01e618636aca2b9abb66b887083acbfcc1d8",
+            "thin_sparse_cov": 0.0134
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_041.png",
+            "image_sha256": "d1298814160c68f8c454b5fa66e1f1195f543daffd1232ff8acf48fe98b0dc68",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_041.png",
+            "freeform_sha256": "0d881f8fbbfda96d0fed4481daf579e9f2ce0cf389c7b5df5ba6bfc4ec1c5972",
+            "freeform_cov": 0.1242,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_041.png",
+            "thin_sparse_sha256": "b1283c33986cc2bef567ef7e98bd593e6d1820fc5903834729f0fd81f2e9535e",
+            "thin_sparse_cov": 0.032
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_041.png",
+            "image_sha256": "11d278dc2ba6abc2456feb4ae923588c21f48ed8c5e790763c9a5309905fdaf0",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_041.png",
+            "freeform_sha256": "5fc4539ef02da6fc29d46b3b1ee2861a73f416672d2095a63893a5779201a7e9",
+            "freeform_cov": 0.1243,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_041.png",
+            "thin_sparse_sha256": "4b6422420520d24d27100723a4fc50ff566f9d7a17527010d3f415546c20b30a",
+            "thin_sparse_cov": 0.03
+          }
+        }
+      },
+      {
+        "id": "test_042",
+        "source": "0843.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_042.png",
+            "image_sha256": "91ea69cb9b0f9caf5bc12375387bedd478de83b466ef69a83ab9200a01c1d27d",
+            "freeform_mask": "data/prepared/test/512/freeform/test_042.png",
+            "freeform_sha256": "421757cb2b2336dbc423ffaa4b4f189041087898c1ddd08d2d0320dde6a7abd0",
+            "freeform_cov": 0.0377,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_042.png",
+            "thin_sparse_sha256": "2061a26e2e3bf4ee1911816cdf5a70060092978153e9bea81547b1715ccd4466",
+            "thin_sparse_cov": 0.0178
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_042.png",
+            "image_sha256": "44634bc8f5c58005622c1230978497ae3d021d3e42f1911f764c793f81b42ec6",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_042.png",
+            "freeform_sha256": "40dbb2edfddf140d1b915335d63dea48307b3dde9a085d5d0a1795045322b3e4",
+            "freeform_cov": 0.0377,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_042.png",
+            "thin_sparse_sha256": "8152c1311437fef95bc7935e97bd8b8713e435faef757edd7a70911dc8fce4ad",
+            "thin_sparse_cov": 0.0293
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_042.png",
+            "image_sha256": "f6c02dfd182dd4f3f20925af9b32b186dc3e5ee545a42bb7b52f7798fa394351",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_042.png",
+            "freeform_sha256": "b547f853ee8220d5da832b65a9d1c512f3ff29cd531f2bde364256b386c26cd9",
+            "freeform_cov": 0.0377,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_042.png",
+            "thin_sparse_sha256": "90a7beea9056911d35ec2781478b959485c7ae1e8afe867916412ac5f03488b9",
+            "thin_sparse_cov": 0.0308
+          }
+        }
+      },
+      {
+        "id": "test_043",
+        "source": "0844.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_043.png",
+            "image_sha256": "23bf06fac4b4067e09572c532037e54928446a38b864528fc33c24f75bf35c04",
+            "freeform_mask": "data/prepared/test/512/freeform/test_043.png",
+            "freeform_sha256": "e0e4fcc11569a69eaaddc524c7aae74c247f043c09c6f70721eb4f53e67ff02a",
+            "freeform_cov": 0.0591,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_043.png",
+            "thin_sparse_sha256": "15a78f08c0591930433dac8cfcde1cd0382e3867f093f65c0bee00dcf0b84edd",
+            "thin_sparse_cov": 0.0132
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_043.png",
+            "image_sha256": "2e0fa55ae2ae52ab2a4bf04e6e89821139254008f4a6832f42f57870ffde9ca4",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_043.png",
+            "freeform_sha256": "90acee7b16460f59787ac2d3e9bd08a0fa73c611138cee302925bdbad762bfc2",
+            "freeform_cov": 0.0589,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_043.png",
+            "thin_sparse_sha256": "73b51defc400d78e3f9ada3e1017d9ea66420b50bf36e2f409365731b2da27fc",
+            "thin_sparse_cov": 0.0218
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_043.png",
+            "image_sha256": "1f14f1f0a462ad8d9bdf9df75e20e847b0b1df5a171b26367e5a27a104f7c178",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_043.png",
+            "freeform_sha256": "7743b4301d4d01a5b594fa17e163e701b3d523f9055440370d983c41ac3d722f",
+            "freeform_cov": 0.059,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_043.png",
+            "thin_sparse_sha256": "26a9dc7dfe2344a0d5ea7d79178fd2e08b16901b0e37477b8e8474fcdaa63ae2",
+            "thin_sparse_cov": 0.016
+          }
+        }
+      },
+      {
+        "id": "test_044",
+        "source": "0845.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_044.png",
+            "image_sha256": "5e167167056356ec0181a9f8e38b177904d8d670da91ab33682adf5c06a2c340",
+            "freeform_mask": "data/prepared/test/512/freeform/test_044.png",
+            "freeform_sha256": "b764fe33e0fb4457431418bbef1504383b51457137f18a9c2fa7b699642b32de",
+            "freeform_cov": 0.0707,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_044.png",
+            "thin_sparse_sha256": "b263917c43357f8a99df76871b64f84dc645e784d3e7a2c7fdb670f1a3e20dce",
+            "thin_sparse_cov": 0.0275
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_044.png",
+            "image_sha256": "ca0974f0b0a4a11d0ba549b2c9dee0601ad289c11d965165f6ad3f6c2226ede3",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_044.png",
+            "freeform_sha256": "1e01a850123cc4256a659d0bea05ef4c54070893ffc10d77898afc07a8ee7c21",
+            "freeform_cov": 0.0707,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_044.png",
+            "thin_sparse_sha256": "30373b7ce59a93b350fcf1403117a5805d29c3bff657425c2156b2ec507e8ab3",
+            "thin_sparse_cov": 0.0281
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_044.png",
+            "image_sha256": "94ffc908a176274efe8ebbd7820b43d33ed1557dde241a405f7d45bc1fc7439b",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_044.png",
+            "freeform_sha256": "c4a2c8a2dd244bc9d4a2cd021a76bafe43243fc274316b6ccd61d3336de95a19",
+            "freeform_cov": 0.0707,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_044.png",
+            "thin_sparse_sha256": "c13ea1ded77f0084369904bf5f56b13fd850542054bf8569dd35a84a46bc5a19",
+            "thin_sparse_cov": 0.0181
+          }
+        }
+      },
+      {
+        "id": "test_045",
+        "source": "0846.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_045.png",
+            "image_sha256": "57e81b3cbb155fdea2f5cedb18f7ea1396226e88c6608e224f8403fc9621d1b7",
+            "freeform_mask": "data/prepared/test/512/freeform/test_045.png",
+            "freeform_sha256": "6d960e1462ce15acad5816e76b7541250bfcde487aabad59e35195cd057641d9",
+            "freeform_cov": 0.0629,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_045.png",
+            "thin_sparse_sha256": "b5c5dd894ae62d8de9dfd8bbcd8de8c0f8196f5b0a95fbc5cca778318b384bd2",
+            "thin_sparse_cov": 0.0114
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_045.png",
+            "image_sha256": "b115dfccc7b959591c94e3c393eeec0a836e93a575ac96bb03d59569a739e907",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_045.png",
+            "freeform_sha256": "8a1c1e0fb0568d6c0f373bf6f69c1d8072274534f9c50a37c395e04bcf1226c7",
+            "freeform_cov": 0.0628,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_045.png",
+            "thin_sparse_sha256": "4b2d6a010bd3fddfada67c764a0f00b344399bc1a30adab445586f55f2c54614",
+            "thin_sparse_cov": 0.0316
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_045.png",
+            "image_sha256": "f5527020346efd8604a1d6ea19eee7516e93dfad982de360f168db093b2b8694",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_045.png",
+            "freeform_sha256": "b6c91f0f6cc55035f0d66f6f5efb7ba6af8d93135e421ed18948f7aa95a7ab6c",
+            "freeform_cov": 0.0628,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_045.png",
+            "thin_sparse_sha256": "2ba5bdadd0d5eb7fdfcbeffa8174247e46d2c54df69e34b1ec3adef0a1715d1c",
+            "thin_sparse_cov": 0.0186
+          }
+        }
+      },
+      {
+        "id": "test_046",
+        "source": "0847.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_046.png",
+            "image_sha256": "f04f49306dadd8c25e22f6dbb94d69b7cc9d253c0a422e3ddad3d706aa23b54f",
+            "freeform_mask": "data/prepared/test/512/freeform/test_046.png",
+            "freeform_sha256": "dfe1a3491adb35bf2c6dfd0dac0e8574500962f62bc6c95db81ed9c6df7ab395",
+            "freeform_cov": 0.1561,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_046.png",
+            "thin_sparse_sha256": "b4b20e46881e9e3fd959a68bbd3a4e8bcf393cc5dd03f5284b32b2911e71445f",
+            "thin_sparse_cov": 0.0363
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_046.png",
+            "image_sha256": "db8770e99cca8f85ce06a8bc958972d77b2480de24d4ec6b87ea9ba5b0e9c7f8",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_046.png",
+            "freeform_sha256": "911e8655f33e4a19be4f29183e744dc05459abedc4c9d2565988d149f51d0467",
+            "freeform_cov": 0.1561,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_046.png",
+            "thin_sparse_sha256": "029efe02e24f6980229284daf7c15927c7b17a686c1eb3c81a82ed645c565d05",
+            "thin_sparse_cov": 0.0296
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_046.png",
+            "image_sha256": "3843e14aced22be4615c8a3c733cb87cef5ba7c0266e7a493ff1a1d990bfecd5",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_046.png",
+            "freeform_sha256": "f56cdd1cdd29112b2430208a4b81ce391e5bb5acdf93f0ea7fccb01f668944c1",
+            "freeform_cov": 0.1561,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_046.png",
+            "thin_sparse_sha256": "2bb71e0976c025953a9bc928a2f6b593d7666a854c82bec7bfb1042512d2d6f2",
+            "thin_sparse_cov": 0.0204
+          }
+        }
+      },
+      {
+        "id": "test_047",
+        "source": "0848.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_047.png",
+            "image_sha256": "8434ab8fd58eb549bffe9aeb107e24f0b4b9ec1395d09a6b2e4ca574891b4e77",
+            "freeform_mask": "data/prepared/test/512/freeform/test_047.png",
+            "freeform_sha256": "d1dedd3d3a70243e8c4dc5adae380b097ce50f275c9af550c64f87ad924b9deb",
+            "freeform_cov": 0.1009,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_047.png",
+            "thin_sparse_sha256": "118eb5b6a58d0bbeaca02cf19f523b5e96e6abe26cdf40e53109045722d177bb",
+            "thin_sparse_cov": 0.0217
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_047.png",
+            "image_sha256": "19afa1c470dc7e35f28196b76d6743163e690192ff1df8ae797bb8287d71424a",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_047.png",
+            "freeform_sha256": "533fa263e1c465ae47991ed0eb47932ccf5d81c63529afab4bcfd8218d8938aa",
+            "freeform_cov": 0.1006,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_047.png",
+            "thin_sparse_sha256": "0f3561355f46ea7e2aeb1b2d0e5b51d85eac45e36a3b7c45495a3c54fec2fee9",
+            "thin_sparse_cov": 0.0247
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_047.png",
+            "image_sha256": "e15ab82938828372c5d19edc754560e72b4492e7e91790105fb9aa0595e28e38",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_047.png",
+            "freeform_sha256": "bf85218e6661b86ebe7ca6999670918736eccc47a5977954498f63849a25ce2b",
+            "freeform_cov": 0.1005,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_047.png",
+            "thin_sparse_sha256": "0e1ca58a5bd9763966d946356dba7fefeb465f83b294bd749cc78d55af233562",
+            "thin_sparse_cov": 0.0187
+          }
+        }
+      },
+      {
+        "id": "test_048",
+        "source": "0849.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_048.png",
+            "image_sha256": "34700f37538851cc62603f50652ec8dc98581dadb6b726e205797f3b1a14c408",
+            "freeform_mask": "data/prepared/test/512/freeform/test_048.png",
+            "freeform_sha256": "bc5be7513f6d8a128854b76f3348a198b66c0347e2b83742ba1256b1da7d8f52",
+            "freeform_cov": 0.0378,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_048.png",
+            "thin_sparse_sha256": "e8566f86d73f91142c45f04ddefd98cdeaa7dde4687a70082ee868ceca3485e1",
+            "thin_sparse_cov": 0.0219
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_048.png",
+            "image_sha256": "4ee93fa274aa80a29093715e1b3e5c83a7297db65a14a9282a146a14b7b67682",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_048.png",
+            "freeform_sha256": "81361aebb0bccb4f107266935252f884c31027ef28fe86d374896485e82058bb",
+            "freeform_cov": 0.0378,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_048.png",
+            "thin_sparse_sha256": "7747e0ad3b21fab2d41f5fa60dbce7e69c7166962c7e870661ece2283143f36e",
+            "thin_sparse_cov": 0.0327
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_048.png",
+            "image_sha256": "5abd7e4d8645b2ebbc41ab80eaead503bbbaa1021143f4d21186b7b3d0a88c73",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_048.png",
+            "freeform_sha256": "7b3ff13b744519d7fceba30616ded24e985484484bf6e8c66417f4306fbd73cb",
+            "freeform_cov": 0.0378,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_048.png",
+            "thin_sparse_sha256": "7d85988f19ebe079d58f38be4ae0e666a1f03c56e9ff29de35abf8243918a500",
+            "thin_sparse_cov": 0.0256
+          }
+        }
+      },
+      {
+        "id": "test_049",
+        "source": "0850.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_049.png",
+            "image_sha256": "d4c337aae6fc9c1e9d1a4743b4db90a8c29dd437a22a9fe7e0bfbd38d81a25f4",
+            "freeform_mask": "data/prepared/test/512/freeform/test_049.png",
+            "freeform_sha256": "501c0e26152e144c68f3d5bab63144c3ab5bc6c0e13a428d88c0c422a4d2f636",
+            "freeform_cov": 0.1627,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_049.png",
+            "thin_sparse_sha256": "8b50c91c9c36449362666f59b5a6084081ffe70aba773fa856ed291fa2c4ecdc",
+            "thin_sparse_cov": 0.0342
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_049.png",
+            "image_sha256": "878d3df4dc57a7f4270bb4f4e760753fc773f0d4ecb1181f080e885294fdf65d",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_049.png",
+            "freeform_sha256": "5e7e3595dfab626609be34db3aadfe669a60f9e16a0d142bb94421c6202a21f3",
+            "freeform_cov": 0.163,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_049.png",
+            "thin_sparse_sha256": "a5ea4a1e6bf6c450d8a4bb6a0f750f952dcf048224ccba456ae724d553437c9b",
+            "thin_sparse_cov": 0.0281
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_049.png",
+            "image_sha256": "25c6fee4d68fd18765b7e9384e8d9a6d3abd49fe21638f0f389926ef9a5d18d4",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_049.png",
+            "freeform_sha256": "995beb4eb188fffbeffda56079b975173c6082354657efb874edad00285c83f2",
+            "freeform_cov": 0.1628,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_049.png",
+            "thin_sparse_sha256": "6bd0af8bb295f52fe64004462edfced9d22f40cd91c87eb13fe6f0a2990df8ae",
+            "thin_sparse_cov": 0.036
+          }
+        }
+      },
+      {
+        "id": "test_050",
+        "source": "0851.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_050.png",
+            "image_sha256": "68da9e42d1c21161e3ee3215a2272e92265a432c4e56e988e460e9fe0a0667f2",
+            "freeform_mask": "data/prepared/test/512/freeform/test_050.png",
+            "freeform_sha256": "e525a67ca11c7bb1189e0760538034939922a8cd8f54292a2556059e2b854364",
+            "freeform_cov": 0.0555,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_050.png",
+            "thin_sparse_sha256": "13864c56b541d8d5f2af1683567df803760e9e59f019c2b897abbdc544f73bc2",
+            "thin_sparse_cov": 0.0364
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_050.png",
+            "image_sha256": "2ac5ed4935e3e76b6b7e924a5a07cf2094343fbb146e90d11d0b91e6f8637ea9",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_050.png",
+            "freeform_sha256": "6f29e68b94190d8eea5f8438944347eab609b03e08adc69c5649769670affa4e",
+            "freeform_cov": 0.0554,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_050.png",
+            "thin_sparse_sha256": "78b3ede6457f92afc5a1c5c4c394c15dce76ab1144fc4607c68bfbc26bc03f74",
+            "thin_sparse_cov": 0.0279
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_050.png",
+            "image_sha256": "1c37967209259a16730749a6008b4c9e89dc9e23e934c76eaf4e4ec20e1843d7",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_050.png",
+            "freeform_sha256": "fac054cbb0bf1ffdaa0a107147ba65574fb7f948877fb2d372d086f326af3069",
+            "freeform_cov": 0.0554,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_050.png",
+            "thin_sparse_sha256": "982de20682726f28c450b57442b56543cbbbf9fb3d1306f8312b7df71e3c68be",
+            "thin_sparse_cov": 0.0295
+          }
+        }
+      },
+      {
+        "id": "test_051",
+        "source": "0852.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_051.png",
+            "image_sha256": "efa478e3d59e13f56dde4718e1f6e84836f0557b923bda3247ccf8d349dce46b",
+            "freeform_mask": "data/prepared/test/512/freeform/test_051.png",
+            "freeform_sha256": "15d7358fdeab78b21e8c661fa89f76a82a814a07cf94c35dd7bd95409ac09c45",
+            "freeform_cov": 0.1708,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_051.png",
+            "thin_sparse_sha256": "52274bafc5acdd4972ce23ee0783cbcf3dade74d211126000e15febab443e2e6",
+            "thin_sparse_cov": 0.0198
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_051.png",
+            "image_sha256": "c6c07842ac463a965b4c3ddc8fc108c5380c5b62ce88ae3caf384ce86882b68a",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_051.png",
+            "freeform_sha256": "b180cdf67f46f32a32824ae2aaba93c93480fd9cc85a31015b27d76da9c5f0e9",
+            "freeform_cov": 0.1708,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_051.png",
+            "thin_sparse_sha256": "213bdbf43edc5992351af753c43a7177e92c86b3e376fd4d94fab5572638cc30",
+            "thin_sparse_cov": 0.0168
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_051.png",
+            "image_sha256": "9155754a69c66bcaf30d303aa9cbf3107a2263c7356a3aca3163ec08ffc3f1c8",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_051.png",
+            "freeform_sha256": "e6bcc0abcaf9f5296bf6b76094568c4aa4da6cf69930b23146b1c6a6549f6a55",
+            "freeform_cov": 0.1708,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_051.png",
+            "thin_sparse_sha256": "9a2fbaac832452e6a674854804c6bc3950d802fe5de8ca7ebf3047a602db8aa0",
+            "thin_sparse_cov": 0.0331
+          }
+        }
+      },
+      {
+        "id": "test_052",
+        "source": "0853.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_052.png",
+            "image_sha256": "3ade988a5c8428062baef464e05c8fef23727b53a780f482c83f51f187b87826",
+            "freeform_mask": "data/prepared/test/512/freeform/test_052.png",
+            "freeform_sha256": "33f983068615d0ea95cf0f4fb9fc3cd8fd0d355d9fecb332ca7950fd6be2a093",
+            "freeform_cov": 0.0182,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_052.png",
+            "thin_sparse_sha256": "158ae98940edb72b1144205218169c6adf79981bd84fa3f9c065735b7b4bd29c",
+            "thin_sparse_cov": 0.0327
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_052.png",
+            "image_sha256": "ae7a102f2d1f7d2c5ef7154a36a20f1bfe65c42d23a6563e0f3c15716b8a2c68",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_052.png",
+            "freeform_sha256": "c0908f6a0a2a34662a8dd55143dc05647c63a5d6965299e82aef35e1750a3a30",
+            "freeform_cov": 0.0182,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_052.png",
+            "thin_sparse_sha256": "39730ba251db28ed58148671107cc6572c375fc7cc0bdc484a811168acc6bee1",
+            "thin_sparse_cov": 0.0203
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_052.png",
+            "image_sha256": "677957cb219c7bdfd9f64301b6a2dca73e3254e5824dcb88136576c157250014",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_052.png",
+            "freeform_sha256": "203328ecb13c9af54a0c335e600700c17e601e810fe4222a261f7aba66219c22",
+            "freeform_cov": 0.0182,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_052.png",
+            "thin_sparse_sha256": "8ab3b00e13c30f5023338e6af0adeea487e53c42b0a1b304de6ed6f2350315cc",
+            "thin_sparse_cov": 0.0232
+          }
+        }
+      },
+      {
+        "id": "test_053",
+        "source": "0854.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_053.png",
+            "image_sha256": "e2c7cfeaa49cf3649ea1c5e964ddd9891e35948d1eb4ba565377ebd38d0a0004",
+            "freeform_mask": "data/prepared/test/512/freeform/test_053.png",
+            "freeform_sha256": "a03a06c170b6661a63c19a1411edd679b4923842915d68e8f5c3508b509b1527",
+            "freeform_cov": 0.0964,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_053.png",
+            "thin_sparse_sha256": "48377a6cb82e504e89984648f7b1b999d3ea16a4ef0afb89747ad7905ae70be8",
+            "thin_sparse_cov": 0.039
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_053.png",
+            "image_sha256": "e6557830167fcfc50d5019df3fab0a64550add78a4a48251a5242a217c83ec24",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_053.png",
+            "freeform_sha256": "7d980e43c3ee88bb16467ebaddc68c4ddc84a7ce9f26c5d402caf7c98099ef00",
+            "freeform_cov": 0.0962,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_053.png",
+            "thin_sparse_sha256": "38d63b0ef113803f533c2aee14d02229f6398f557926459de78484b9a6857b94",
+            "thin_sparse_cov": 0.0287
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_053.png",
+            "image_sha256": "ac166cd2f4dfc35e856d297c8a0c63fe74c54d13f7ffec7e51aabdefbed37bfb",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_053.png",
+            "freeform_sha256": "31f64347d3e56ff0b39e8326479987a7900ba123268f719cabb5e2403e77ef50",
+            "freeform_cov": 0.0962,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_053.png",
+            "thin_sparse_sha256": "8f621be3288059aaaf16332241de212df8ec42e3661073191ae88029ba835f69",
+            "thin_sparse_cov": 0.0304
+          }
+        }
+      },
+      {
+        "id": "test_054",
+        "source": "0855.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_054.png",
+            "image_sha256": "806fe8951e8a5952e59a1b45dd58c21ca86b87e4a08af32b6de8535349addae6",
+            "freeform_mask": "data/prepared/test/512/freeform/test_054.png",
+            "freeform_sha256": "70025a4888073e486f2be9ce2509286dd4d04b59e677f3d07473d5ff4d7efe7e",
+            "freeform_cov": 0.0991,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_054.png",
+            "thin_sparse_sha256": "dadeca89bde025bd44020e314f680b3446dd5421792d39823a1739f99b67fe1e",
+            "thin_sparse_cov": 0.0205
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_054.png",
+            "image_sha256": "69f6d4f2271db7c929b39b47bd46a3f76fe48baa7504551e5040ad3a9516d55c",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_054.png",
+            "freeform_sha256": "c823fbf3df79e1cf1f21b0fa5e816babd3dee7d67e73e14a08e9860c6d3842b3",
+            "freeform_cov": 0.0992,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_054.png",
+            "thin_sparse_sha256": "0eff43994808a34c14a901190cf872e278ac79f641ab45e0b368fa32445ea017",
+            "thin_sparse_cov": 0.0167
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_054.png",
+            "image_sha256": "42680943c17465e5554847c356483f43b0d7864e5c845708bf1fcb6b02d2ddf6",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_054.png",
+            "freeform_sha256": "f3d9c390bbda9197608f2ef40ae56bb06d61ecfec85738a769f1fbce1247f91d",
+            "freeform_cov": 0.0992,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_054.png",
+            "thin_sparse_sha256": "99d789fbfa42d2dd3419d6d97c76d06e1137be07d4f21d2e36c15c3925999201",
+            "thin_sparse_cov": 0.0199
+          }
+        }
+      },
+      {
+        "id": "test_055",
+        "source": "0856.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_055.png",
+            "image_sha256": "e4d56a9ace59265e5ddc92445d2e4cfd37949dfd4f14847c96bc042397b83563",
+            "freeform_mask": "data/prepared/test/512/freeform/test_055.png",
+            "freeform_sha256": "7ab191712c458a74bc638b4c4165eea6b44b0e20c5da5e731c37e822381eaebc",
+            "freeform_cov": 0.0819,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_055.png",
+            "thin_sparse_sha256": "f0f421dd80fef48d1764d48af18eb70921479ab295fa5ceabbe2633325c3ed03",
+            "thin_sparse_cov": 0.027
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_055.png",
+            "image_sha256": "0d21ddd7d8fd529eea94131ea097310d198d6eee9dd0aa2e93af4266dade6e02",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_055.png",
+            "freeform_sha256": "3d32115ec4dda09517c8b25c029a3051cc34e517371ba921e89c7375056991b6",
+            "freeform_cov": 0.0818,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_055.png",
+            "thin_sparse_sha256": "13f74734da6c35cd8ddfb3eb474f8ee8a124f52171341fceebcdc3f5fb933528",
+            "thin_sparse_cov": 0.0254
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_055.png",
+            "image_sha256": "2c33e4fb3059b0d064d98b2ff490a8b85b92f4bbd56d9f6cb27a30928b1a4464",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_055.png",
+            "freeform_sha256": "be3fdb944cf13fbb34954974fc1ed5007f613e6c433426a97952b48ca50c2599",
+            "freeform_cov": 0.0819,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_055.png",
+            "thin_sparse_sha256": "71bab15c714308cdd63e04cff63b3a68f0f0a406b1ce02badae974460e6929f6",
+            "thin_sparse_cov": 0.0311
+          }
+        }
+      },
+      {
+        "id": "test_056",
+        "source": "0857.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_056.png",
+            "image_sha256": "1bf8f14ac6110ac45e7ba3fa4eb720cf29a386d30c0c7bfc240008a913090149",
+            "freeform_mask": "data/prepared/test/512/freeform/test_056.png",
+            "freeform_sha256": "67376864f61831666d2c4ac008127a430a66bd1f7c8cbfd09a32aea8d2332bfe",
+            "freeform_cov": 0.0334,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_056.png",
+            "thin_sparse_sha256": "4165810fd5a75287c3f8941aa74e7674f64036d04a322a8ae47621dda7c26d12",
+            "thin_sparse_cov": 0.0175
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_056.png",
+            "image_sha256": "df1939950cab26eaaa3daf848f3de1df958172faafb8d6d5d2ba9e1ebef694d7",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_056.png",
+            "freeform_sha256": "37cc7950f507a93f84eb0cae5307e2786be8057c9a88765c6e911123339171e9",
+            "freeform_cov": 0.0334,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_056.png",
+            "thin_sparse_sha256": "ed583e691a5a5aaaa17bcd94d3f6e27783641ee64e58a71e648d6b8b80aa90fb",
+            "thin_sparse_cov": 0.0292
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_056.png",
+            "image_sha256": "55d26aaba4d6c58d98e7e04d68db6e71766884d342d56c55ce4c7f2214ec2636",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_056.png",
+            "freeform_sha256": "8c84f4105bf7d69bec61f76bf7592febe00f0d89f3556d781a2abe6203633058",
+            "freeform_cov": 0.0333,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_056.png",
+            "thin_sparse_sha256": "0fb2994b0968f6998db20a8cd0329881d427b97a87227f4aca33cfe844a909e0",
+            "thin_sparse_cov": 0.0318
+          }
+        }
+      },
+      {
+        "id": "test_057",
+        "source": "0858.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_057.png",
+            "image_sha256": "d16045fbf4fb322fec3171b1b80501a6f260b5636f559bb3bca44110dd980a90",
+            "freeform_mask": "data/prepared/test/512/freeform/test_057.png",
+            "freeform_sha256": "e17360865540fb6c13a00f34ec4bb2b9d0bd8cf0c718c8d4b22c0c608a517904",
+            "freeform_cov": 0.0678,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_057.png",
+            "thin_sparse_sha256": "b72d5db737b05f43986d1a61e2ec41dd70e99d4041546631b1a2620687d5eacd",
+            "thin_sparse_cov": 0.0254
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_057.png",
+            "image_sha256": "8aa454fb949cda4e3220d88959418780cc06fe87d22b83e72829f7dda6c9cab9",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_057.png",
+            "freeform_sha256": "bf6e2522e476f657ca2674275bf270f49125cca89f94195afde88754ed4fc8b0",
+            "freeform_cov": 0.0679,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_057.png",
+            "thin_sparse_sha256": "fa194a23fffa60a3f109183486fa4c02b0bc4a36fb3b5dabcb355493a97d1e8f",
+            "thin_sparse_cov": 0.0267
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_057.png",
+            "image_sha256": "b68e589b71c76422cfaf1316f408875e3890903882b23abab1eea14b5fa5df90",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_057.png",
+            "freeform_sha256": "5d306923682fdf32998594470aad2bb83804991e5044b3eba42a0d3c4c98e0d5",
+            "freeform_cov": 0.0679,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_057.png",
+            "thin_sparse_sha256": "7b2398bee74077bc2b3b5adcddb5a1de3aa26b398b96a3af6f4278a49ce7a618",
+            "thin_sparse_cov": 0.0324
+          }
+        }
+      },
+      {
+        "id": "test_058",
+        "source": "0859.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_058.png",
+            "image_sha256": "15d662a19f054213d37bb160562e47bbe71d01645e08c3971701d91027a67d37",
+            "freeform_mask": "data/prepared/test/512/freeform/test_058.png",
+            "freeform_sha256": "7db354f9074a0a5135ce881efbd4fe000d7bfdf59af1a2ec060f0ea914842340",
+            "freeform_cov": 0.0932,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_058.png",
+            "thin_sparse_sha256": "c8f72579a3ec735a81afed6d8378a36fbebc2a1e3f460cb0a23a3ee775a91081",
+            "thin_sparse_cov": 0.0252
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_058.png",
+            "image_sha256": "457e6df5bf7b29409ae9b78ac4a5d04df090f21417bc132fd1c368fb5a9f2051",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_058.png",
+            "freeform_sha256": "57d20f08c4338fd29914630d0da3a986ac5aea3448212f0f6841f3878a901e62",
+            "freeform_cov": 0.0932,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_058.png",
+            "thin_sparse_sha256": "27f94a00871f1bce643bf05761a2dd76b5bda03177cda5f8bba2724b681b9014",
+            "thin_sparse_cov": 0.0266
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_058.png",
+            "image_sha256": "9212d7dc5933689eda4c63cfaf1a6a5ee14d85f1b88e25b9774c3bf1b135f872",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_058.png",
+            "freeform_sha256": "1cb667deec5288ee1788a74ad22fab103adcd4433251e52f0160827bc172dc39",
+            "freeform_cov": 0.0932,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_058.png",
+            "thin_sparse_sha256": "1599f845b7b66a14f21d273c8a6c59f05027639da4bacb28d922265ce7dba846",
+            "thin_sparse_cov": 0.0343
+          }
+        }
+      },
+      {
+        "id": "test_059",
+        "source": "0860.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_059.png",
+            "image_sha256": "477e108159d96f47e43784d2cc04f6d3aef567509527126d57afaece8d1163fc",
+            "freeform_mask": "data/prepared/test/512/freeform/test_059.png",
+            "freeform_sha256": "f77868ea12f3306f62fa91a1d47ae458d264ee8aa56cb927322d845f85c39714",
+            "freeform_cov": 0.0607,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_059.png",
+            "thin_sparse_sha256": "c767ef48cd0099495c776218e3fd451c9f51a1c1cb21b7ce91f96c81929b0737",
+            "thin_sparse_cov": 0.0341
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_059.png",
+            "image_sha256": "d4ffbde6f9bce4e49cd89ed29c8f1cbc9e0efc5a483957d45a3c7a3f297d15f8",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_059.png",
+            "freeform_sha256": "b57ced4961ef532bc8803f0401c6e095d434768d84721edb6c3a4b6d6a79e87c",
+            "freeform_cov": 0.0608,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_059.png",
+            "thin_sparse_sha256": "c7c209f769c196adbb6b070883a2a5c1d6580284e3d100531c3f4a2d0f21c4f5",
+            "thin_sparse_cov": 0.0196
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_059.png",
+            "image_sha256": "633676a4cd70541cfac928ea661db3b0494d1d9de7038c079fc966172ba7c065",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_059.png",
+            "freeform_sha256": "b47e9f7d78cec0cac5a18bb745c581c0df473a398a00342682e555a4accd5100",
+            "freeform_cov": 0.0607,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_059.png",
+            "thin_sparse_sha256": "fbbe7f8db86e46a4834ba275435a022357f70886754fc46127c9950be0b6f181",
+            "thin_sparse_cov": 0.0223
+          }
+        }
+      },
+      {
+        "id": "test_060",
+        "source": "0861.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_060.png",
+            "image_sha256": "8d38df75558a0b0ff741c34dbecce5a124228285d973ecfb8cf753f72548706d",
+            "freeform_mask": "data/prepared/test/512/freeform/test_060.png",
+            "freeform_sha256": "d8929ee1ac6a028aaf5cf36993f244a6e27729c16337385cbeccc618c8193121",
+            "freeform_cov": 0.0276,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_060.png",
+            "thin_sparse_sha256": "f65a33a55a76dc3682efe99eb41227755fa0c46aa9e97a9bd3eb7705722b0321",
+            "thin_sparse_cov": 0.0224
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_060.png",
+            "image_sha256": "79635f52c1720c9601cf350716f98d6fd0923351ada343dc022d53057b46ff2a",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_060.png",
+            "freeform_sha256": "3af1ba690cb0a5120bbcd31160ab51c59134b331e8a880de15d488825f5c9f70",
+            "freeform_cov": 0.0275,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_060.png",
+            "thin_sparse_sha256": "35029bec9076b7b0a972849498374d065f01854f3d9f8e095457f1b542b628fb",
+            "thin_sparse_cov": 0.0184
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_060.png",
+            "image_sha256": "716240a1b8c953723b619cf55e94d987a32dfe1f0d0eb8efce39ecd5eb7dc51e",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_060.png",
+            "freeform_sha256": "edea6168f8b14b71f587778eec540e989acade5146ec9acef5e0b4e7bfc60a26",
+            "freeform_cov": 0.0275,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_060.png",
+            "thin_sparse_sha256": "53997547f0988c86b33dc245e02f916fe0651ccd475f9e4fcfed63865cd58d71",
+            "thin_sparse_cov": 0.0229
+          }
+        }
+      },
+      {
+        "id": "test_061",
+        "source": "0862.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_061.png",
+            "image_sha256": "189b411513cabf38a1e2a8fed0e0945e0a098db3d3d1e39f173102364148f3c4",
+            "freeform_mask": "data/prepared/test/512/freeform/test_061.png",
+            "freeform_sha256": "38a1f9d6a58b7d7a26b053715db9b9686b1066818ce1a7378df46a0ee55bbf30",
+            "freeform_cov": 0.0849,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_061.png",
+            "thin_sparse_sha256": "7029864b80079f368a8ccef598fc762a372e8e6568681b725afb059bfb5bbe91",
+            "thin_sparse_cov": 0.0317
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_061.png",
+            "image_sha256": "8c6dafb02a7da465934ca9095bb1ac306b0fb74de4539720935785e3f3fa4bb9",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_061.png",
+            "freeform_sha256": "c606394fce97cd949aaf88e26ba0d2932e2b58f1261055c1b2013b13384e37bd",
+            "freeform_cov": 0.0849,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_061.png",
+            "thin_sparse_sha256": "2baeb898c811402b1d11df2253045d653f5bff34387e47d072412bad848fadda",
+            "thin_sparse_cov": 0.0233
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_061.png",
+            "image_sha256": "207aaf08678b51692ab55dfd5aa0c303eb139cd0a6a78f7ec26d13c8f4ba5327",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_061.png",
+            "freeform_sha256": "a6d2cfb137588dee5ca4b18611f4e2f7bb07c71e7db61143b61790e37c2b38de",
+            "freeform_cov": 0.0849,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_061.png",
+            "thin_sparse_sha256": "bab2fecb19a1443bc03027a0228f198ad7b83cbae1024331562440113a1f23e0",
+            "thin_sparse_cov": 0.0214
+          }
+        }
+      },
+      {
+        "id": "test_062",
+        "source": "0863.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_062.png",
+            "image_sha256": "db30dc979151adebb71450e2bc410eebadc7add9f9427ada972a4a1eaf6f1744",
+            "freeform_mask": "data/prepared/test/512/freeform/test_062.png",
+            "freeform_sha256": "0409c7338ac865a5281aba59e997dee2dcbba4e1ff65433038e90794622569fd",
+            "freeform_cov": 0.0589,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_062.png",
+            "thin_sparse_sha256": "18686942d712bcb8dc2808335fcd1c542ae757f736a21572906b7a511b770034",
+            "thin_sparse_cov": 0.0318
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_062.png",
+            "image_sha256": "2f0fdd8688e237160a9bc9f15a32f506a9e0bb1c0626e5fecb7adf0dfda3a205",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_062.png",
+            "freeform_sha256": "992b60938a26d83d8d360fd794ccb1558cc7f2e9196f87cefd8fda7bdc977122",
+            "freeform_cov": 0.0587,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_062.png",
+            "thin_sparse_sha256": "2b7bbe7be2323f9aed5f80483ad2a6883306ad9fc9a31f264963c97a0d7ff433",
+            "thin_sparse_cov": 0.0274
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_062.png",
+            "image_sha256": "d41793626904780d393e027bbd81d06a103bf180051ac62253e65cabc1694e82",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_062.png",
+            "freeform_sha256": "778266f9e7ff902f1a0f5e2336f70eade6026b36fdcf65320d80ade6bee64379",
+            "freeform_cov": 0.0587,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_062.png",
+            "thin_sparse_sha256": "8d474147044cca6158ecb76eb699b53d4913a7edb8ff533e605a7bf5a43bf7ea",
+            "thin_sparse_cov": 0.0246
+          }
+        }
+      },
+      {
+        "id": "test_063",
+        "source": "0864.png",
+        "files": {
+          "512": {
+            "image": "data/prepared/test/512/images/test_063.png",
+            "image_sha256": "c3608358af22e03740c2e8cb2962fea84d6197ed65a79760233b10f59cb8df19",
+            "freeform_mask": "data/prepared/test/512/freeform/test_063.png",
+            "freeform_sha256": "56330056d3055eece322bc8c50b8633c8098e3faa5fc6218a4392312ad3b01b0",
+            "freeform_cov": 0.0713,
+            "thin_sparse_mask": "data/prepared/test/512/thin_sparse/test_063.png",
+            "thin_sparse_sha256": "d49c293d24cf70ebf25f26c0a383d0607f433462f483dd598c4c2a26038f0ad5",
+            "thin_sparse_cov": 0.0143
+          },
+          "1024": {
+            "image": "data/prepared/test/1024/images/test_063.png",
+            "image_sha256": "6a6346fab020fd67942dfb9bace68f77bda14bedbccc016d9cd52dedf89f2721",
+            "freeform_mask": "data/prepared/test/1024/freeform/test_063.png",
+            "freeform_sha256": "4ffd3b52552a90c7ad9dd23a3f1e237c4be1cf322b1dc56b4e11c00ff97580f5",
+            "freeform_cov": 0.0713,
+            "thin_sparse_mask": "data/prepared/test/1024/thin_sparse/test_063.png",
+            "thin_sparse_sha256": "6bb424172197eddf7b8cdb3f62903f27e75631727d35c6db06696994bae1421e",
+            "thin_sparse_cov": 0.0322
+          },
+          "2048": {
+            "image": "data/prepared/test/2048/images/test_063.png",
+            "image_sha256": "2d8cbe6f77d96fd7e5d0b17a73ceb5fc84f48d26d9b10d9def9699d31addb417",
+            "freeform_mask": "data/prepared/test/2048/freeform/test_063.png",
+            "freeform_sha256": "7accd1e33a417ebaa5c81d5a53ec58b2f1f3199d01869230cfd4a0f53bd597e7",
+            "freeform_cov": 0.0713,
+            "thin_sparse_mask": "data/prepared/test/2048/thin_sparse/test_063.png",
+            "thin_sparse_sha256": "defcb60734b0e5b3808e071fdc2f8f9c5ab19d458af2438177c07645c5cbfe42",
+            "thin_sparse_cov": 0.0238
+          }
+        }
+      }
+    ]
+  }
+}
